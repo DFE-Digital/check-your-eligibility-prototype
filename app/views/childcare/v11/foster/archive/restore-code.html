@@ -36,12 +36,18 @@
         <p>You will be able to reconfirm this code and edit child, carer, and partner details when the code is restored.</p>
 
 
-        {{ govukButton({
+         <div class="govuk-button-group">
+          {{ govukButton({
           text: "Restore code",
-          classes: "govuk-button--primary",
           href: "/childcare/v11/foster/code/restored"
-        }) }}
+          }) }}
 
+          {{ govukButton({
+            text: "Cancel",
+            classes: "govuk-button--secondary",
+          href: "/childcare/v11/foster/code/archived"
+          }) }}
+        </div>
 
 
 

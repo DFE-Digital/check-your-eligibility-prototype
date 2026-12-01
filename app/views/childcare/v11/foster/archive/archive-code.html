@@ -1,7 +1,7 @@
 {% extends "/layouts/childcare/v11/layout-childcare.html" %}
 
 {% block pageTitle %}
-  Archive eligibility code of Laslo Small?
+  Archive eligibility code for Laslo Small?
 {% endblock %}
 
 {% block beforeContent %}
@@ -30,15 +30,23 @@
 
       <div class="govuk-grid-column-two-thirds">
 
-        <h1 class="govuk-heading-l">Archive eligibility code of Laslo Small?</h1>
+        <h1 class="govuk-heading-l">Archive eligibility code for Laslo Small?</h1>
 
         <p>You can view and restore archived codes.</p>
 
-        {{ govukButton({
+         <div class="govuk-button-group">
+          {{ govukButton({
           text: "Archive code",
-          classes: "govuk-button--warning",
           href: "/childcare/v11/foster/code/archived?archive=success&code=archived"
-        }) }}
+          }) }}
+
+          {{ govukButton({
+            text: "Cancel",
+            classes: "govuk-button--secondary",
+          href: "/childcare/v11/foster/code/expired"
+          }) }}
+        </div>
+
 
 
 

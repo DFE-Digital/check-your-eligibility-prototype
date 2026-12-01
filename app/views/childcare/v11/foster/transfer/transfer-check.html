@@ -32,15 +32,6 @@
 
         <h1 class="govuk-heading-l">Transfer family of Archana Mistry?</h1>
 
-        <div class="govuk-warning-text">
-          <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
-          <strong class="govuk-warning-text__text">
-            <span class="govuk-visually-hidden">Warning</span>
-            You will no longer be able to view or edit this family, children or eligibility codes.
-          </strong>
-        </div>
-
-
         <dl class="govuk-summary-list">
           <div class="govuk-summary-list__row">
             <dt class="govuk-summary-list__key">
@@ -53,13 +44,37 @@
               <a class="govuk-link" href="/childcare/v11/foster/transfer/transfer">Change<span class="govuk-visually-hidden">local authority</span></a>
             </dd>
           </div>
+
         </dl>
 
-        {{ govukButton({
+        <p>Family includes eligibility codes for:</p>
+
+        <ul>
+          <li>Jasper Hayes</li>
+          <li>Casper Hayes</li>
+        </ul>
+
+        <div class="govuk-warning-text">
+          <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+          <strong class="govuk-warning-text__text">
+            <span class="govuk-visually-hidden">Warning</span>
+            You will no longer be able to view or edit this family, children or eligibility codes.
+          </strong>
+        </div>
+
+
+        <div class="govuk-button-group">
+          {{ govukButton({
           text: "Transfer family",
-          classes: "govuk-button--warning",
           href: "/childcare/v11/foster/foster?transfer=success"
-        }) }}
+          }) }}
+
+          {{ govukButton({
+            text: "Cancel",
+            classes: "govuk-button--secondary",
+          href: "/childcare/v11/foster/family/live"
+          }) }}
+        </div>
 
 
 
