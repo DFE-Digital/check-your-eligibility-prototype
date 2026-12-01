@@ -1,0 +1,112 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+{% set pageName="Guidance for running a batch check" %}
+
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <h1 class="govuk-heading-l"> {{pageName}}
+    </h1>
+
+    <p>You can run a batch check to verify the eligibility of multiple children for free school meals.</p>
+
+
+    <h3 class="govuk-heading-m">Batch check steps</h3>
+
+    <p>You have 3 steps to complete a batch check.</p>
+    <ol class="govuk-body">
+      <li>Download the CSV file template.</li>
+      <li>Fill in the template with the required information for each child.</li>
+      <li>Review any errors in the file and make any corrections before uploading.</li>
+    </ol>
+
+    <p>Use a file size smaller than 10MB.</p>
+
+    <!-- <img alt="Description about the image" class="govuk-image" style="max-width: 500%; height: auto;" src="/public/images/guidance-images/batchcheck-temp-image.png"> -->
+
+    <p><b>Example of the batch check template</b></p>
+
+    <!--fix - image needs updating-->
+
+    <p><img src="/public/images/guidance-images/batchcheck-temp-image.png" class="govuk-image"
+        style="max-width: 90%; height: auto;" alt="Spreadsheet example"></p>
+
+    <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+    <h3 class="govuk-heading-m">Upload the file</h3>
+    <p>To upload the file, select <b>Choose file</b>.</p>
+    <p>You will be presented with a window where you can find and select the file you created and completed in the first
+      step. Select the file, then select <b>Open</b>.</p>
+    <p>Select <b>Run a batch check</b> to process the file.</p>
+
+
+      <!--fix - image needs updating-->
+    <p><img src="/public/images/guidance-images/enhanced-batchcheck-screen1.png" class="govuk-image"
+        style="max-width: 90%; height: auto;" alt="Batch check screen"></p>
+
+
+    <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+    <h3 class="govuk-heading-m">Errors</h3>
+    <p>If there are issues with your data, you’ll see an error page listing the problem rows in the CSV file.
+    </p>
+
+     <!--fix - image needs updating-->
+    <p><img src="/public/images/guidance-images/enhanced-data-errors.png" class="govuk-image"
+        style="max-width: 90%; height: auto;"></p>
+
+    <div class="govuk-inset-text">
+      Example<br>
+      <!-- fix think this error message is out of date-->
+      Line 9: Issue with date of birth.</div>
+
+
+    <p>To fix the errors:</p>
+    <ul class="govuk-body">
+      <li>open the CSV file and locate the relevant line, for example 'Line 9'</li>
+      <li>Correct the data and save the file again</li>
+      <li>Upload the updated file and click <b>Run a batch check</b></li>
+    </ul>
+    <!--fix IS THIS CORRECT???  -->
+    <p>“Line 1” refers to the first row where you entered a parent’s information not row 1 on the spreadsheet.</p>
+
+    <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+    <h3 class="govuk-heading-m">Results of batch checks</h3>
+    <p><b>Eligible targeted</b> - The children of this parent or guardian are eligible for free school meals and additional support.​</p>
+    <p><b>Eligible expanded</b> - The children of this parent or guardian are eligible for free school meals only.​</p>
+    <p><b>Not eligible at time of check</b> - The children of this parent or guardian are not eligible for free school meals at the time of the check.
+      If the parent or guardian thinks they are eligible, ask them to provide supporting evidence.
+      <a href="/fsm/v9/la/guidance/reviewing-evidence">View the list of acceptable evidence</a>.
+        ​</p>
+    <p><b>Information does not match records</b> - We were unable to match the parent or guardian details with other government department records. Check that you entered the parent or guardian last name in full and that all other details are correct.​</p>
+    <p><strong>System error</strong> - There was a problem with the service.
+            When there is a system error, there will be additional <strong>Error code</strong> and <strong>Correlation ID</strong> columns in the CSV file.
+            You can copy and paste codes and IDs to report errors to our support team using the <a href="https://customerhelpportal.education.gov.uk/">Customer Help Portal</a>.
+          </p>
+
+
+    <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+    <h3 class="govuk-heading-m" id="further-assistance">Get help and support</h3>
+
+    <p>Use the <a href="https://customerhelpportal.education.gov.uk/" class="govuk-link">Customer Help Portal</a> to
+      contact us and get help.</p>
+
+  </div>
+</div>
+
+
+    {% endblock %}

@@ -1,0 +1,145 @@
+
+      <p class="govuk-body">Enter the details of the parent or guardian who applied for free school meals.</p>
+
+      {{ govukInput({
+        label: {
+          text: "First name"
+        },
+        id: "parent-firstname",
+        name: "parent-firstname",
+        value: data["parent-firstname"],
+        autocomplete: "given-name",
+        classes: "govuk-input--width-20",
+        spellcheck: false
+      }) }}
+
+      {{ govukInput({
+        label: {
+          text: "Last name"
+        },
+        id: "parent-surname",
+        name: "parent-surname",
+        value: data["parent-surname"],
+        autocomplete: "family-name",
+        classes: "govuk-input--width-20",
+        spellcheck: false
+      }) }}
+
+      {{ govukInput({
+        label: {
+          text: "Email address (optional)"
+        },
+        id: "email",
+        name: "email",
+        value: data["email"],
+        autocomplete: "email",
+        classes: "govuk-input--width-20",
+        spellcheck: false
+      }) }}
+
+      {{ govukDateInput({
+        id: "dob",
+        namePrefix: "dob",
+        fieldset: {
+          legend: {
+            text: "Date of birth",
+            isPageHeading: false,
+            classes: "govuk-fieldset__legend--m"
+          }
+        },
+        hint: {
+          text: "For example, 31 3 1980"
+        },
+        items: [
+          {
+            name: "day",
+            value: data["dob-day"],
+            classes: "govuk-input--width-2"
+          },
+          {
+            name: "month",
+            value: data["dob-month"],
+            classes: "govuk-input--width-2"
+          },
+          {
+            name: "year",
+            value: data["dob-year"],
+            classes: "govuk-input--width-4"
+          }
+        ]
+      }) }}
+
+      {% set niHtml %}
+        {{ govukInput({
+          label: {
+            text: "National Insurance number"
+          },
+          id: "nationalInsuranceNumber",
+          name: "nationalInsuranceNumber",
+          value: data["nationalInsuranceNumber"],
+          classes: "govuk-!-width-one-third govuk-input--extra-letter-spacing",
+          hint: {
+                  text: "For example, ‘QQ 12 34 56 C’"
+                },
+          spellcheck: false
+        }) }}
+      {% endset -%}
+
+      {% set asrHtml %}
+        {{ govukInput({
+          label: {
+            text: "Asylum support reference number"
+          },
+          id: "asr-number-entered",
+          name: "asr-number-entered",
+          value: data["asr-number-entered"],
+          classes: "govuk-!-width-one-third",
+          hint: {
+                  text: "For example, 123456789 or 12/34/56789"
+                },
+          spellcheck: false
+        }) }}
+      {% endset -%}
+
+      {{ govukRadios({
+        name: "identifierType",
+        id: "identifierType",
+        fieldset: {
+          legend: {
+            text: "National Insurance number or asylum support reference",
+            isPageHeading: false,
+            classes: "govuk-fieldset__legend--m"
+          }
+        },
+        hint: {
+          text: "Select one option."
+        },
+        items: [
+          {
+            value: "ni",
+            text: "National Insurance number",
+            checked: data["identifierType"] == "ni",
+            conditional: {
+              html: niHtml
+            }
+          },
+          {
+            value: "asr",
+            text: "Asylum support reference",
+            checked: data["identifierType"] == "asr",
+            conditional: {
+              html: asrHtml
+            }
+          }
+        ]
+      }) }}
+
+      <p class="govuk-body">
+        <a class="govuk-link" rel="noreferrer noopener" target="_blank" href="https://www.gov.uk/government/publications/free-school-meals-guidance-for-schools-and-local-authorities/providing-free-school-meals-to-families-with-no-recourse-to-public-funds-nrpf">Parent or guardian has no recourse to public funds (NRPF) (opens in new tab)</a>
+      </p>
+
+      {{ govukButton({
+        text: "Run check"
+      }) }}
+
+

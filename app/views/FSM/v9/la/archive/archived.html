@@ -1,0 +1,49 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+
+
+{% set pageName="Record for Emily Johnson has been archived" %}
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+      <div class="govuk-panel govuk-panel--confirmation">
+        <h1 class="govuk-panel__title">
+          {{pageName}}
+        </h1>
+
+        <div class="govuk-panel__body">
+          Application reference number<br> 44455453
+        </div>
+        <br>
+          <div class="govuk-panel__body">
+          Archived on {{ "today" | govukDate }}
+        </div>
+      </div>
+
+      <!-- fix - could this page just be turned into a success banner on application page itself -->
+
+      <!-- ffix v8-4 version link goes to a list of archived records, but is not refereneced anywhere else so I've updated to match test-->
+
+      <p class="govuk-body govuk-!-margin-top-6">
+        Your organisation can no longer edit this record.
+        Go to the <a href="/fsm/v9/la/applications/archived">archived record</a> to view or restore this record.
+      </p>
+
+      <div class="govuk-warning-text">
+        <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+        <strong class="govuk-warning-text__text">
+          <span class="govuk-visually-hidden">Warning</span>
+          This record will be deleted after 6 months if it is not restored.
+        </strong>
+      </div>
+
+  </div>
+</div>
+
+
+
+{% endblock %}

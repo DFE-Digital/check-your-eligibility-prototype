@@ -1,0 +1,81 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName="Telford and Wrekin Council" %}
+{% set Service="Manage eligibility for free school meals" %}
+
+
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-full">
+      <span class="govuk-caption-l">{{pageName}}</span>
+      <h1 class="govuk-heading-l">{{Service}}</h1>
+
+
+
+    <div class="dfe-grid-container">
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h3 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/la/check/enter-details">Run a check for one parent or guardian</a>
+            </h2>
+            <p>Run an eligibility check for one parent or guardian.</p>
+        </div>
+      </div>
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/la/batch/upload">Run a batch check</a>
+          </h2>
+          <p>Run an eligibility check for multiple parents or guardians.</p>
+        </div>
+      </div>
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="">Review applications</a>
+          </h2>
+          <p>Review evidence provided for pending applications.</p>
+        </div>
+      </div>
+
+       <!-- <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="">Recheck applications</a>
+          </h2>
+          <p>Check whether children already receiving free school meals remain eligible for the next academic year.</p>
+        </div>
+      </div> -->
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/la/search/search">Search all records</a>
+          </h2>
+          <p>Search all pupil free school meal records and export results.</p>
+        </div>
+      </div>
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header" href="/fsm/v9/la/guidance/guidance">Guidance</a>
+          </h2>
+          <p>Read guidance on using this service, completing checks and reviewing evidence.</p>
+        </div>
+      </div>
+
+    </div>
+
+</div>
+</div>
+
+{% endblock %}

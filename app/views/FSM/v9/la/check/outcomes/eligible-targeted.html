@@ -1,0 +1,76 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName = "Children eligible for targeted free school meals" %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+      <div class="govuk-notification-banner__header">
+        <h1 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+
+          {{ pageName }}
+        </h1>
+      </div>
+      <div class="govuk-notification-banner__content">
+        <h3 class="govuk-notification-banner__heading">
+          The children of {{ data["parent-firstname"] or "Tina" }} {{ data["parent-surname"] or "Lofts" }} are eligible for free school meals and additional support.
+        </h3>
+      </div>
+    </div>
+
+     <h2 class="govuk-heading-m">Eligibility details</h2>
+
+      <dl class="govuk-summary-list">
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">Status</dt>
+          <dd class="govuk-summary-list__value">
+            <strong class="govuk-tag govuk-tag--purple">Eligible targeted</strong>
+          </dd>
+        </div>
+
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">Eligibility end date</dt>
+          <dd class="govuk-summary-list__value">31 August 2027</dd>
+        </div>
+      </dl>
+
+
+      <p class="govuk-body">
+        The result of this check is valid for the academic year {{ academicYear }}. You must complete annual rechecks to confirm ongoing eligibility.
+      </p>
+
+      <p class="govuk-body">
+        <a href="/fsm/v9/la/guidance/rechecks" class="govuk-link">
+          How and when to complete annual rechecks
+        </a>
+      </p>
+
+      {% include "/fsm/v9/includes/tiers-explainer" %}
+
+       <p>You can <a href="" class="govuk-link" onclick="printPage()">print this page</a> for the parent or guardian to keep.</p>
+
+      {% from "govuk/components/button/macro.njk" import govukButton %}
+
+      <div class="govuk-button-group">
+        {{ govukButton({
+          text: "Continue to add child details",
+          href: "/fsm/v9/la/check/apply/child-details"
+        }) }}
+
+        <a class="govuk-link" href="/fsm/v9/la/check/enter-details">Run another check</a>
+      </div>
+
+        </div>
+      </div>
+
+<script>
+  function printPage() {
+      window.print();  // This will open the print dialog
+  }
+</script>
+
+{% endblock %}
+
