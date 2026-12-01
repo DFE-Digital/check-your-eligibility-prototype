@@ -15,7 +15,7 @@
     "dfe-frontend": "^2.0.1",
     "express": "^5.1.0",
     "govuk-frontend": "^5.13.0",
-    "govuk-prototype-kit": "13.18.1",
+    "govuk-prototype-kit": "14.0.4",
     "hmrc-frontend": "^6.97.0",
     "jquery": "3.7.1",
     "lodash": "^4.17.21",

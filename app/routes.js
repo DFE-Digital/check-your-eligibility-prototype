@@ -43,7 +43,18 @@ const url = require('url')
 const fs = require('fs')
 
 const radioButtonRedirect = require('radio-button-redirect')
-router.use(radioButtonRedirect)
+
+router.use((req, res, next) => {
+  if (req.body != null) {
+    return radioButtonRedirect(req, res, next)
+  }
+
+  return radioButtonRedirect({
+    body: {},
+    query: req.query,
+    session: req.session
+  }, res, next)
+})
 
 // mvp3 Pass the router to the routes folder
 require('./routes/mvp3/account')(router);
@@ -98,7 +109,7 @@ require('./routes/fsm/private_beta/v8-4/verify')(router);
 require('./routes/fsm/private_beta/v8-4/school-record-search')(router);
 
 
-router.get('*', function (req, res, next) {
+router.get('/{*splat}', function (req, res, next) {
 
 
 //v7-3
