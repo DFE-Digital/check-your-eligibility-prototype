@@ -98,7 +98,7 @@ require('./routes/fsm/private_beta/v8-4/verify')(router);
 require('./routes/fsm/private_beta/v8-4/school-record-search')(router);
 
 
-router.get('*', function (req, res, next) {
+router.get('/{*splat}', function (req, res, next) {
 
 
 //v7-3
