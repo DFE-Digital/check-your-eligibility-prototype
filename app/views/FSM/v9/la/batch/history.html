@@ -1,0 +1,112 @@
+{% extends "/layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName="Batch checks" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+
+      {% if (data['createApplication'] == "success") %}
+
+      <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+        <div class="govuk-notification-banner__header">
+          <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+            Applications successfully created
+          </h2>
+        </div>
+        <div class="govuk-notification-banner__content">
+          <h3 class="govuk-notification-banner__heading">
+            310 applications created for batch check Greenwood25_1csv on 11 June 2026
+          </h3>
+          <p class="govuk-body"><strong class="govuk-tag govuk-tag--purple">Eligible targeted</strong> <strong>169</strong></p>
+          <p class="govuk-body"><strong class="govuk-tag govuk-tag--green">Eligible expanded</strong> <strong>141</strong></p>
+          <!-- <p class="govuk-body"><strong class="govuk-tag govuk-tag--red">Not eligible</strong> <strong>123</strong></p>
+          <p class="govuk-body"><strong class="govuk-tag govuk-tag--grey">Could not check</strong> <strong>47</strong></p> -->
+        </div>
+      </div>
+
+      {% else %}
+
+
+
+      {% endif %}
+
+
+
+  </div>
+</div>
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+
+  <!--fix i've copied test as v8-4 didn't look correct and was missing a column-->
+
+  <h1 class="govuk-heading-l">Batch check history</h1>
+
+    <table class="govuk-table govuk-table--small-text-until-tablet">
+      <caption class="govuk-table__caption govuk-table__caption--s govuk-!-margin-bottom-4">Showing 3 batch files
+        uploaded in the last 7 days
+      </caption>
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th scope="col" class="govuk-table__header">Filename</th>
+          <th scope="col" class="govuk-table__header">Number of records</th>
+          <th scope="col" class="govuk-table__header">Final name in check</th>
+          <th scope="col" class="govuk-table__header">Date submitted</th>
+          <th scope="col" class="govuk-table__header">Submitted by</th>
+          <th scope="col" class="govuk-table__header">Status</th>
+          <th scope="col" class="govuk-table__header">Actions</th>
+        </tr>
+      </thead>
+      <tbody class="govuk-table__body">
+         <tr class="govuk-table__row">
+          <td class="govuk-table__cell">fsm-la-nov-26.csv</td>
+          <td class="govuk-table__cell">12</td>
+          <td class="govuk-table__cell">Francis</td>
+          <td class="govuk-table__cell">{{ "today" | govukDate }} {{ "now" | govukTime }}</td>
+          <td class="govuk-table__cell">Sally Smith</td>
+          <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--blue">In progress</strong></td>
+          <td class="govuk-table__cell">
+
+          </td>
+        </tr>
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell">Greenwoodprim25_1.csv</td>
+          <td class="govuk-table__cell">1234</td>
+          <td class="govuk-table__cell">Warren</td>
+          <td class="govuk-table__cell">{{ "today" | govukDate }} 12:13pm</td>
+          <td class="govuk-table__cell">Sally Smith</td>
+          <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">Applications created</strong></td>
+          <td class="govuk-table__cell">
+            <a href="">Search applications</a> |
+            <a href="">Download results</a>
+          </td>
+        </tr>
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell">fsm-checks-october.csv</td>
+          <td class="govuk-table__cell">586</td>
+          <td class="govuk-table__cell">Turner</td>
+          <td class="govuk-table__cell">{{ "today" | govukDate }} 8:13am</td>
+          <td class="govuk-table__cell">Jeff Clark</td>
+          <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--yellow">Checks completed</strong></td>
+          <td class="govuk-table__cell">
+            <a href="">View results</a> |
+            <a href="">Download results</a>
+          </td>
+        </tr>
+    </table>
+
+
+  </div>
+</div>
+
+{% endblock %}

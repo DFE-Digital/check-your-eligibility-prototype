@@ -1,0 +1,91 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName = "Not eligible at time of check" %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+
+    <div class="govuk-notification-banner" role="region" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+      <div class="govuk-notification-banner__header">
+        <h1 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+          {{ pageName }}
+        </h1>
+      </div>
+      <div class="govuk-notification-banner__content">
+        <h3 class="govuk-notification-banner__heading">
+         The children of this <!--fix should this include parent's name like eligible outcomes--> parent or guardian are not eligible for free school meals at the time of the check
+        </h3>
+        <p class="govuk-body">If the parent or guardian thinks they are eligible, ask them to provide supporting evidence. </p>
+      </div>
+    </div>
+
+
+
+     <h2 class="govuk-heading-m">Parent or guardian details checked</h2>
+
+    <dl class="govuk-summary-list">
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">
+          Last name
+        </dt>
+        <dd class="govuk-summary-list__value">
+            {{ data["parent-surname"] or "Nolan" }}
+        </dd>
+      </div>
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">
+          Date of birth
+        </dt>
+        <dd class="govuk-summary-list__value">
+          {{ data["dob-day"] or "10" }} {{ data["dob-month"] or "April" }} {{ data["dob-year"] or "1984" }}
+        </dd>
+      </div>
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">
+          National Insurance number
+        </dt>
+        <dd class="govuk-summary-list__value">
+          {{ data["nationalInsuranceNumber"] or "PN123456A" }}
+        </dd>
+      </div>
+    </dl>
+
+
+    <h2 class="govuk-heading-m">What to do next</h2>
+
+    <p>If the parent or guardian provides supporting evidence, you'll need to review it and decide if they're eligible.</p>
+
+
+    <p>If you are a local authority where schools review evidence, the school will need to review supporting evidence provided by the parent or guardian.</p>
+
+    <p><a href="/fsm/v9/la/guidance/reviewing-evidence" target="blank">See a complete list of acceptable evidence (opens in new tab).</a></p>
+
+
+      <div class="govuk-button-group">
+        {{ govukButton({
+          text: "Continue to add child details",
+          href: "/fsm/v9/la/check/appeal/child-details"
+        }) }}
+
+        <!--fix v8-4 missing add evidence flow for an LA -->
+
+        <a class="govuk-link" href="/fsm/v9/la/check/enter-details">Run another check</a>
+      </div>
+
+      <!-- fix this appears above buttons on other outcome pages -->
+      <p>You can <a href="" class="govuk-link" onclick="printPage()">print this page</a> for the parent or guardian to keep.</p>
+
+  </div>
+</div>
+
+<script>
+  function printPage() {
+      window.print();  // This will open the print dialog
+  }
+</script>
+
+{% endblock %}
+
