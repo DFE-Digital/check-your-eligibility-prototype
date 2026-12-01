@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "build": "node -e \"require('govuk-prototype-kit/lib/build').generateAssetsSync()\"",
+    "build": "node scripts/build-assets.js",
     "dev": "govuk-prototype-kit dev",
     "serve": "govuk-prototype-kit serve",
     "start": "node app/start.js",
@@ -11,7 +11,7 @@
     "@govuk-prototype-kit/common-templates": "2.0.1",
     "@govuk-prototype-kit/step-by-step": "2.2.4",
     "@ministryofjustice/frontend": "7.1.0",
-    "@x-govuk/govuk-prototype-filters": "2.0.3",
+    "@x-govuk/govuk-prototype-filters": "2.2.1",
     "dfe-frontend": "^2.0.1",
     "express": "^5.1.0",
     "govuk-frontend": "^5.13.0",
