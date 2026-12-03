@@ -18,7 +18,7 @@
 
     {% if (data['transfer'] == "success") %}
 
-    <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+     <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
       <div class="govuk-notification-banner__header">
         <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
           Success
@@ -28,6 +28,7 @@
         <h3 class="govuk-notification-banner__heading">
           Family transferred to  {{ data["la-picker"] or "Rochdale Borough Council" }}
         </h3>
+        <p>Contact {{ data["la-picker"] or "Rochdale Borough Council" }} to let them know the foster family and eligibility codes have been transferred.</p>
       </div>
     </div>
 
