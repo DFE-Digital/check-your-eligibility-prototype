@@ -1,0 +1,79 @@
+{% extends "layouts/FSM/v9/layout-fsm-parent.html" %}
+{% set pageName="Add your children's details" %}
+{%block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <div class="govuk-panel govuk-panel--confirmation">
+        <h1 class="govuk-panel__title">Application and evidence sent</h1>
+        <div class="govuk-panel__body">
+           Submitted on<br><strong>{{ "today" | govukDate }} {{ "now" | govukTime }}</strong>
+        </div>
+      </div>
+
+       <p class="govuk-!-margin-top-8">We have sent you a confirmation email.</p>
+
+
+      <table class="govuk-table govuk-!-margin-top-7">
+        <caption class="govuk-table__caption govuk-table__caption--m">
+          Children you have applied for
+        </caption>
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header app-custom-class">Name</th>
+            <th scope="col" class="govuk-table__header app-custom-class">School</th>
+            <th scope="col" class="govuk-table__header app-custom-class">
+              Reference
+            </th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <th scope="row" class="govuk-table__header">Samual Tesfay</th>
+            <td class="govuk-table__cell">St Kings Primary School</td>
+            <td class="govuk-table__cell">44455453</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <hr class="govuk-section-break govuk-section-break--m">
+      <table class="govuk-table">
+        <caption class="govuk-table__caption govuk-table__caption--m">
+          Evidence you have sent
+        </caption>
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header app-custom-class">Evidence</th>
+
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="#">eden_tesfay_ucstatement.pdf</a></td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="#">edentesfay_bank_statement.doc</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+
+      <h2 class="govuk-heading-m">What happens next</h2>
+
+      <p>The school will contact you with a decision when your evidence has been reviewed. This usually takes about 1 week.</p>
+      <p>If you do not received an update, contact the school administrator.</p>
+
+      <p> You can <a href="" class="govuk-link" onclick="printPage()">print this page</a> for your records.</p>
+
+
+
+      <p>
+        <a href="">What did you think about this service?</a> (takes 30 seconds)
+      </p>
+
+
+    </div>
+  </div>
+
+
+  {% endblock %}
