@@ -1,0 +1,72 @@
+{% extends "layouts/FSM/index/layout-dfe-index-fsm-2.html" %}
+{% block pageTitle %}
+  Free school meals prototype
+{% endblock %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+
+     {%- from "moj/components/sub-navigation/macro.njk" import mojSubNavigation -%}
+
+    {{ mojSubNavigation({
+      label: "Sub navigation",
+      items: [
+      {
+        text: "Design and research",
+        href: "/FSM/index/research"
+      },
+      {
+        text: "Ready for development",
+        href: "/fsm/index/dev"
+      },
+      {
+        text: "Documentation",
+        href: "/fsm/index/documentation",
+        active: true
+      }
+      ]
+    }) }}
+
+
+    <h1 class="govuk-heading-l">
+      Documentation
+    </h1>
+
+     <h2 class="govuk-heading-m">Service design</h2>
+    <ul>
+      <li><a href="https://lucid.app/lucidspark/d6b82cb3-3452-4c33-94e2-c17cd370a823/edit?invitationId=inv_d16f7755-461f-4194-aa43-88d78089414b&page=0_0#">FSM service blueprints</a></li>
+    </ul>
+
+    <h2 class="govuk-heading-m">Design</h2>
+
+    <ul>
+      <li><a href="https://lucid.app/lucidspark/ded7543b-3c15-4316-aa1d-2caf62cdfb0f/edit?invitationId=inv_6b3baccf-b803-4f4e-b2f7-dcc87c703d56">Free school meals user journeys lucid board</a> </li>
+    </ul>
+
+    <h2 class="govuk-heading-m">Content</h2>
+
+    <ul>
+      <li><a href="">TBC notifications</a></li>
+      <li><a href="">TBC content docs</a></li>
+    </ul>
+
+    <h2 class="govuk-heading-m">User research</h2>
+
+    <p class="govuk-!-read">Links to findings from each round of usability testing are listed on the <a href="/fsm/index/research">Design and Research page</a> with the corresponding prototype version.</p>
+
+    <ul>
+      <li><a href="">TBC User needs</a> </li>
+      <li><a href="">TBC other research documents</a></li>
+    </ul>
+
+
+
+
+  </div>
+</div>
+
+
+{% endblock %}

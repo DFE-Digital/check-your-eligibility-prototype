@@ -1,0 +1,135 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% set childId = "44455453" %}
+{% set childDOB = "22 Sep 2012" %}
+{% set schoolName = "Hilltop Elementary" %}
+{% set schoolAddress = "Manchester, M25 1QA" %}
+{% set parentDOB = "15 Mar 1980" %}
+{% set parentName = "Alex Johnson" %}
+{% set email = "alex.johnson@example.com" %}
+{% set nationalInsurance = "AB123456C" %}
+{% set parentId = "44455454A" %}
+{% set childName = "Emily Johnson" %}
+{% set endDate = "31 Aug 2027" %}
+{% set pageName = "" ~ childName %}
+
+{% block content %}
+
+<!-- fix review application status card - could turn into application details, move reference up, add submitted on date, and improve status line -->
+
+<!-- fix I have removed manage record dropdown button as the other options don't seem relevant anymore-->
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-one-half">
+    <span class="govuk-caption-l">{{childId}}</span>
+        <h1 class="govuk-heading-l">{{childName}}</h1>
+  </div>
+  <div class="govuk-grid-column-one-half">
+    <div style="float:right;">
+      {{ govukButton({
+      text: "Archive record",
+      classes: "govuk-button--secondary govuk-!-margin-top-4",
+      href: "/fsm/v9/la/archive/archive"
+    }) }}
+
+    </div>
+
+
+  </div>
+</div>
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+
+    <div class="govuk-summary-card">
+        <div class="govuk-summary-card__title-wrapper">
+          <h2 class="govuk-summary-card__title">
+            Application status
+          </h2>
+        </div>
+        <div class="govuk-summary-card__content">
+          <dl class="govuk-summary-list">
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                <strong class="govuk-tag govuk-tag--yellow">
+                    Upload evidence
+                </strong>
+              </dt>
+              <dd class="govuk-summary-list__value">
+                <!-- fix is this text needed? it's not in test-->
+                This application needs evidence uploaded.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+
+
+      {% include "/fsm/v9/includes/application-details" %}
+
+      <!-- fix could add button at top for adding evidence to make it more obvious
+       also not sure why displaying the summary list if there's no info in it -->
+
+      <div class="govuk-summary-card">
+        <div class="govuk-summary-card__title-wrapper">
+          <h2 class="govuk-summary-card__title">
+            Supporting evidence
+          </h2>
+          <ul class="govuk-summary-card__actions">
+            <li class="govuk-summary-card__action">
+              <a class="govuk-link" href="/fsm/v9/la/review/upload-evidence">Add supporting evidence<span class="govuk-visually-hidden"></span></a>
+            </li>
+          </ul>
+        </div>
+        <div class="govuk-summary-card__content">
+          <dl class="govuk-summary-list">
+             <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Date uploaded
+              </dt>
+              <dd class="govuk-summary-list__value">
+
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                File name
+              </dt>
+              <dd class="govuk-summary-list__value">
+
+              </dd>
+            </div>
+
+            <!-- fix old prototype has evidence status row, but I don't know what this is for so I've hidden it
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Evidence status
+              </dt>
+              <dd class="govuk-summary-list__value">
+
+              </dd>
+            </div>
+
+            -->
+
+          </dl>
+        </div>
+      </div>
+
+
+
+
+  </div>
+</div>
+
+
+{% endblock %}
+

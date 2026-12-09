@@ -1,0 +1,132 @@
+{# 1 #}
+{% from 'node_modules/dfe-frontend/packages/components/header/macro.njk' import header %}
+
+{# 2 #}
+{% extends "govuk-prototype-kit/layouts/govuk-branded.njk" %}
+
+{% set govukRebrand = true %}
+
+{# 3 #}
+{% block header %}
+
+
+
+<header class="govuk-header" data-module="govuk-header">
+  <div class="govuk-header__container govuk-width-container">
+      <div class="govuk-header__logo">
+        <a href="/fsm/index/research" class="govuk-header__link govuk-header__link--homepage">
+            <img src="/public/images/department-for-education_white.png" alt="Department for Education" class="govuk-header__logotype">
+        </a>
+      </div>
+      <div class="dfe-header__content" id="content-header">
+        <ul class="dfe-header__action-links govuk-!-margin-top-3">
+            <li>
+                <a href="#" class="govuk-link govuk-link--inverse ">Sign out</a>
+            </li>
+        </ul>
+      </div>
+  </div>
+</header>
+
+{% from "govuk/components/service-navigation/macro.njk" import govukServiceNavigation %}
+
+{{ govukServiceNavigation({
+  rebrand: "true",
+  serviceName: "Manage eligibility for free school meals",
+  serviceUrl: "/fsm/v9/school/dashboard",
+  navigation: [
+    {
+      href: "/fsm/v9/school/check/enter-details",
+      text: "Run a check"
+    },
+    {
+      href: "/fsm/v9/school/batch/upload",
+      text: "Run a batch check"
+    },
+    {
+      href: "/fsm/v9/school/review/review-list",
+      text: "Review appplications"
+    },
+    {
+      href: "/fsm/v9/school/finalise/finalise-list",
+      text: "Add applications to MIS"
+    },
+    {
+      href: "/fsm/v9/school/transfer/transfers",
+      text: "Transfer records"
+    },
+    {
+      href: "/fsm/v9/school/search/search",
+      text: "Search records"
+    },
+    {
+      href: "/fsm/v9/school/guidance/guidance",
+      text: "Guidance"
+    },
+    {
+      href: "/fsm/v9/school/guidance/download-pdf",
+      text: "Download form"
+    }
+  ]
+}) }}
+
+<!-- fix could we update search nav item to just 'search' to save space -->
+
+<div class="app-phase-banner__wrapper govuk-!-margin-top-2">
+
+  <div class="govuk-phase-banner app-phase-banner govuk-width-container">
+    <p class="govuk-phase-banner__content">
+      <strong class="govuk-tag govuk-phase-banner__content__tag">
+        Prototype
+      </strong>
+      <span class="govuk-phase-banner__text">
+        This is a prototype used to test the service
+      </span>
+    </p>
+  </div>
+
+</div>
+
+{% endblock %}
+
+
+
+{% block footer %}
+ {{ govukFooter({
+   rebrand: "true",
+   meta: {
+     items: [
+       {
+         href: "https://www.gov.uk/government/organisations/department-for-education/about/personal-information-charter",
+         text: "Privacy"
+       },
+       {
+         href: "#",
+         text: "Cookies"
+       },
+       {
+        href: "¢",
+        text: "Accessibility statement"
+      },
+      {
+        href: "https://customerhelpportal.education.gov.uk/",
+        text: "Contact us",
+        attributes: {
+          target: "_blank"
+        }
+      },
+      {
+        href: "/manage-prototype/clear-data",
+        text: "Clear data"
+      }
+     ],
+     visuallyHiddenTitle: "Footer links"
+   }
+ }) }}
+{% endblock %}
+
+{# 4 #}
+{% block scripts %}
+  {{ super() }}
+
+{% endblock %}

@@ -1,0 +1,110 @@
+{% extends "layouts/FSM/v9/layout-fsm-basic.html" %}
+{% set pageName="Generate a report" %}
+
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+        <h1 class="govuk-heading-l">{{pageName}}</h1>
+        <p>Generate a report showing the checks carried out using this service and the outcome of each check.</p>
+
+
+        <p>Select a date range for the report.</p>
+
+
+        {{ govukSelect({
+          id: "date-select",
+          name: "date-select",
+          label: {
+            text: "Date range",
+            classes: "govuk-fieldset__legend--m"
+          },
+          items: [
+            {
+              value: "30-days",
+              text: "Last 30 days",
+              selected: true
+            },
+            {
+              value: "60-days",
+              text: "Last 60 days"
+            },
+            {
+              value: "90-days",
+              text: "Last 90 days"
+            }
+          ]
+        }) }}
+
+        <!--
+        {{ govukDateInput({
+          id: "start-date",
+          namePrefix: "start-date",
+          fieldset: {
+            legend: {
+              text: "Start date",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--m"
+            }
+          },
+          hint: {
+            text: "For example, 27 3 2007"
+          }
+        }) }}
+
+        {{ govukDateInput({
+          id: "end-date",
+          namePrefix: "end-date",
+          fieldset: {
+            legend: {
+              text: "End date",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--m"
+            }
+          },
+          hint: {
+            text: "For example, 27 3 2007"
+          }
+        }) }} -->
+
+        <p>Select the check types you want to include in the report.</p>
+
+
+        {{ govukSelect({
+          id: "checktype",
+          name: "checktype",
+          label: {
+            text: "Check type",
+            classes: "govuk-fieldset__legend--m"
+          },
+          items: [
+            {
+              value: "All",
+              text: "All checks",
+              selected: true
+            },
+            {
+              value: "Individual",
+              text: "Individual checks"
+            },
+            {
+              value: "Batch",
+              text: "Batch checks"
+            }
+          ]
+        }) }}
+                <a class="govuk-button" href="reports" role="button">Generate report</a>
+
+
+  </div>
+</div>
+
+    {% endblock %}

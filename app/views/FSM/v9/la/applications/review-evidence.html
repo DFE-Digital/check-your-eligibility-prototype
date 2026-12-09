@@ -1,0 +1,182 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% set childId = "44455453" %}
+{% set childDOB = "22 Sep 2012" %}
+{% set schoolName = "Hilltop Elementary" %}
+{% set schoolAddress = "Manchester, M25 1QA" %}
+{% set parentDOB = "15 Mar 1980" %}
+{% set parentName = "Alex Johnson" %}
+{% set email = "alex.johnson@example.com" %}
+{% set nationalInsurance = "AB123456C" %}
+{% set parentId = "44455454A" %}
+{% set childName = "Emily Johnson" %}
+{% set endDate = "31 Aug 2027" %}
+{% set pageName = "" ~ childName %}
+
+{% block content %}
+
+<!-- fix review application status card - could turn into application details, move reference up, add submitted on date, and improve status line -->
+
+<!-- fix I have removed manage record dropdown button as the other options don't seem relevant anymore-->
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-one-half">
+    <span class="govuk-caption-l">{{childId}}</span>
+        <h1 class="govuk-heading-l">{{childName}}</h1>
+  </div>
+  <div class="govuk-grid-column-one-half">
+    <div style="float:right;">
+      {{ govukButton({
+      text: "Archive record",
+      classes: "govuk-button--secondary govuk-!-margin-top-4",
+      href: "/fsm/v9/la/archive/archive"
+    }) }}
+
+    </div>
+
+
+  </div>
+</div>
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+
+    <div class="govuk-summary-card">
+        <div class="govuk-summary-card__title-wrapper">
+          <h2 class="govuk-summary-card__title">
+            Application status
+          </h2>
+        </div>
+        <div class="govuk-summary-card__content">
+          <dl class="govuk-summary-list">
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                <strong class="govuk-tag govuk-tag--blue">
+                    Review application
+                </strong>
+              </dt>
+              <dd class="govuk-summary-list__value">
+                <!-- fix is this text needed? it's not in test-->
+                This application is ready for you to review the evidence
+              </dd>
+            </div>
+            <!--
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                End date
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ endDate }}
+              </dd>
+            </div>
+            -->
+          </dl>
+        </div>
+      </div>
+
+
+
+      {% include "/fsm/v9/includes/application-details" %}
+
+      <div class="govuk-summary-card">
+        <div class="govuk-summary-card__title-wrapper">
+          <h2 class="govuk-summary-card__title">
+            Supporting evidence
+          </h2>
+        </div>
+        <div class="govuk-summary-card__content">
+          <dl class="govuk-summary-list">
+             <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Date uploaded
+              </dt>
+              <dd class="govuk-summary-list__value">
+                25 November 2026
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                File name
+              </dt>
+              <dd class="govuk-summary-list__value">
+                <a href="/fsm/v9/la/review/evidence">uc_statement_2026.pdf</a>
+              </dd>
+            </div>
+
+            <!-- fix old prototype has evidence status row, but I don't know what this is for so I've hidden it
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Evidence status
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{nationalInsurance}}
+              </dd>
+            </div>
+            -->
+
+          </dl>
+        </div>
+      </div>
+
+      <form method="post" action="/fsm/v9/la/review/approve">
+        {{ govukRadios({
+          name: "decision",
+          fieldset: {
+            legend: {
+              text: "Record a decision",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--m"
+            }
+          },
+          hint: {
+            text: "View the supporting evidence before making a decision."
+          },
+          items: [
+            {
+              value: "approve-targeted",
+              text: "Approve for targeted free school meals",
+              value: "targeted~/fsm/v9/la/review/approve?tier=targeted"
+            },
+            {
+              value: "approve-expanded",
+              text: "Approve for expanded free school meals",
+              value: "expanded~/fsm/v9/la/review/approve?tier=expanded"
+            },
+            {
+              value: "decline",
+              text: "Decline application",
+              value: "decline~/fsm/v9/la/review/decline"
+            },
+            {
+              value: "more",
+              text: "Request more evidence",
+              value: "request~/fsm/v9/la/review/request-more"
+            }
+          ]
+        }) }}
+
+
+          <div class="govuk-button-group">
+            <button type="submit" class="govuk-button" data-module="govuk-button">
+              Save and continue
+            </button>
+
+              <a class="govuk-link" href="fsm/v9/la/review/review-list">Return to review list</a>
+          </div>
+      </form>
+
+
+
+  </div>
+</div>
+
+
+{% endblock %}
+

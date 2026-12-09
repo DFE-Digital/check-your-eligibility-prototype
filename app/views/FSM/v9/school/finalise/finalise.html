@@ -1,0 +1,50 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName="Finalise these applications"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-l">{{pageName}}?</h1>
+
+        <div class="govuk-warning-text">
+          <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+          <strong class="govuk-warning-text__text">
+            <span class="govuk-visually-hidden">Warning</span>
+            Applications should only be finalised after you've added the details to your own system.
+          </strong>
+        </div>
+
+        {% from "govuk/components/button/macro.njk" import govukButton %}
+
+        <div class="govuk-button-group">
+          {{ govukButton({
+            text: "Yes, finalise now",
+            href: "/fsm/v9/school/finalise/finalise-list?finalise=success"
+          }) }}
+
+          <!-- fix not sure what this button label is meant to be test says No, return to table,-->
+
+           {{ govukButton({
+            text: "Cancel",
+            classes: "govuk-button--secondary",
+            href: "javascript:window.history.back()"
+          }) }}
+
+
+        </div>
+
+
+  </div>
+</div>
+
+{% endblock %}
+

@@ -43,6 +43,7 @@
                             <th scope="col" class="govuk-table__header" aria-sort="none">School</th>
                             <th scope="col" class="govuk-table__header" aria-sort="none">Parent name</th>
                             <th scope="col" class="govuk-table__header" aria-sort="none">Submitted on</th>
+                            <!-- fix should this say end date rather than valid until -->
                             <th scope="col" class="govuk-table__header" aria-sort="none">Valid until</th>
                             <th scope="col" class="govuk-table__header" aria-sort="none">Status</th>
                         </tr>
@@ -55,7 +56,7 @@
                     -->
                     <tbody class="govuk-table__body">
                         <tr class="govuk-table__row matches-filters" data-school="Oakwood High" data-status="Eligible expanded" data-phase="Primary" data-submission-date="2020-09-25">
-                        <th scope="row" class="govuk-table__header"><a href="#">44455453</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/eligible-expanded">44455453</a></th>
                         <td class="govuk-table__cell">Emily Johnson</td>
                         <td class="govuk-table__cell">{{ "2018-09-20" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Oakwood High</td>
@@ -66,7 +67,7 @@
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Oakwood High" data-status="Review application" data-phase="Primary" data-submission-date="2018-09-20">
-                        <th scope="row" class="govuk-table__header"><a href="#">45678765</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/review-evidence">45678765</a></th>
                         <td class="govuk-table__cell">Theo Jones</td>
                         <td class="govuk-table__cell">{{ "2018-06-10" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Oakwood High</td>
@@ -77,7 +78,7 @@
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Springfield Primary" data-status="Upload evidence" data-phase="Primary" data-submission-date="2018-09-20">
-                        <th scope="row" class="govuk-table__header"><a href="#">45678765</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/upload-evidence">45678765</a></th>
                         <td class="govuk-table__cell">Rachel Brown</td>
                         <td class="govuk-table__cell">{{ "2018-06-10" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Springfield Primary</td>
@@ -88,7 +89,7 @@
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Oakfield Primary School" data-status="Upload evidence" data-phase="Primary" data-submission-date="2023-09-25">
-                        <th scope="row" class="govuk-table__header"><a href="#">44455456</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/upload-evidence">44455456</a></th>
                         <td class="govuk-table__cell">Tilly Langley</td>
                         <td class="govuk-table__cell">{{ "2017-12-03" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Oakfield Primary School</td>
@@ -98,30 +99,30 @@
                         <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--yellow">Upload evidence</strong></td>
                         </tr>
 
-                        <tr class="govuk-table__row matches-filters" data-school="Springfield Primary School" data-status="Not entitled" data-phase="Primary" data-submission-date="2023-09-25">
-                        <th scope="row" class="govuk-table__header"><a href="#">89009800</a></th>
+                        <tr class="govuk-table__row matches-filters" data-school="Springfield Primary School" data-status="Not entitled after review" data-phase="Primary" data-submission-date="2023-09-25">
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/reviewed-not-eligible">89009800</a></th>
                         <td class="govuk-table__cell">Lincoln Francis</td>
                         <td class="govuk-table__cell">{{ "2017-12-13" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Springfield Primary School</td>
                         <td class="govuk-table__cell">Susan Francis</td>
                         <td class="govuk-table__cell">{{ "2023-09-25" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">No date</td>
-                        <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Not eligible</strong></td>
+                        <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--orange">Reviewed not eligible</strong></td>
                         </tr>
 
-                        <tr class="govuk-table__row matches-filters" data-school="Beacon View school" data-status="Review application" data-phase="Primary" data-submission-date="2024-05-18">
-                        <th scope="row" class="govuk-table__header"><a href="#">47031485</a></th>
+                        <tr class="govuk-table__row matches-filters" data-school="Beacon View school" data-status="Eligible targeted" data-phase="Primary" data-submission-date="2024-05-18">
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/eligible-targeted">47031485</a></th>
                         <td class="govuk-table__cell">Aleysha Gislason</td>
                         <td class="govuk-table__cell">{{ "2018-12-17" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Beacon View school</td>
                         <td class="govuk-table__cell">Martin Gislason</td>
                         <td class="govuk-table__cell">{{ "2024-05-18" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">No date</td>
-                        <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--blue">Review application</strong></td>
+                        <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--purple">Eligible targeted</strong></td>
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Silver Birch Primary School" data-status="Receiving targeted FSM" data-phase="Primary" data-submission-date="2024-05-27">
-                        <th scope="row" class="govuk-table__header"><a href="#">44398199</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/receiving-targted">44398199</a></th>
                         <td class="govuk-table__cell">India Cruickshank</td>
                         <td class="govuk-table__cell">{{ "2021-05-26" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Silver Birch Primary School</td>
@@ -131,19 +132,19 @@
                         <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--turquoise">Receiving targeted FSM</strong></td>
                         </tr>
 
-                        <tr class="govuk-table__row matches-filters" data-school="Meadowpark school" data-status="Upload evidence" data-phase="Primary" data-submission-date="2024-07-13">
-                        <th scope="row" class="govuk-table__header"><a href="#">43923095</a></th>
+                        <tr class="govuk-table__row matches-filters" data-school="Meadowpark school" data-status="Receiving expanded FSM" data-phase="Primary" data-submission-date="2024-07-13">
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/receiving-expanded">43923095</a></th>
                         <td class="govuk-table__cell">Jan Kerluke</td>
                         <td class="govuk-table__cell">{{ "2018-08-02" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Meadowpark school</td>
                         <td class="govuk-table__cell">Miller Kerluke</td>
                         <td class="govuk-table__cell">{{ "2024-07-13" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">No date</td>
-                        <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--yellow">Upload evidence</strong></td>
+                        <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--turquoise">Receiving expanded FSM</strong></td>
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Brookside Primary School" data-status="Eligible targeted" data-phase="Primary" data-submission-date="2024-05-05">
-                        <th scope="row" class="govuk-table__header"><a href="#">90681766</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/eligible-targeted">90681766</a></th>
                         <td class="govuk-table__cell">Alfonso Romaguera</td>
                         <td class="govuk-table__cell">{{ "2018-05-30" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Brookside Primary School</td>
@@ -154,7 +155,7 @@
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Kingsmead High School" data-status="Archived" data-phase="Primary" data-submission-date="2026-07-01">
-                        <th scope="row" class="govuk-table__header"><a href="#">53652496</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/archived">53652496</a></th>
                         <td class="govuk-table__cell">Lettita Gottlieb</td>
                         <td class="govuk-table__cell">{{ "2018-12-11" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Kingsmead High School</td>
@@ -165,7 +166,7 @@
                         </tr>
 
                         <tr class="govuk-table__row matches-filters" data-school="Westhaven High" data-status="Eligible expanded" data-phase="Primary" data-submission-date="2025-07-22">
-                        <th scope="row" class="govuk-table__header"><a href="#">61613745</a></th>
+                        <th scope="row" class="govuk-table__header"><a href="/fsm/v9/la/applications/eligible-targeted">61613745</a></th>
                         <td class="govuk-table__cell">Sami Hassan</td>
                         <td class="govuk-table__cell">{{ "2018-11-28" | govukDate("truncate") }}</td>
                         <td class="govuk-table__cell">Westhaven High</td>

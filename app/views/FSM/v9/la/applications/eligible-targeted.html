@@ -1,0 +1,91 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% set childId = "44455453" %}
+{% set childDOB = "22 Sep 2012" %}
+{% set schoolName = "Hilltop Elementary" %}
+{% set schoolAddress = "Manchester, M25 1QA" %}
+{% set parentDOB = "15 Mar 1980" %}
+{% set parentName = "Alex Johnson" %}
+{% set email = "alex.johnson@example.com" %}
+{% set nationalInsurance = "AB123456C" %}
+{% set parentId = "44455454A" %}
+{% set childName = "Emily Johnson" %}
+{% set endDate = "31 Aug 2027" %}
+{% set pageName = "" ~ childName %}
+
+{% block content %}
+
+<!-- fix review application status card - could turn into application details, move reference up, add submitted on date, and improve status line -->
+
+<!-- fix I have removed manage record dropdown button as the other options don't seem relevant anymore-->
+
+<!-- fix should eligible targeted and expanded have option on record page to finalise for schools? -->
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-one-half">
+    <span class="govuk-caption-l">{{childId}}</span>
+        <h1 class="govuk-heading-l">{{childName}}</h1>
+  </div>
+  <div class="govuk-grid-column-one-half">
+    <div style="float:right;">
+      {{ govukButton({
+      text: "Archive record",
+      classes: "govuk-button--secondary govuk-!-margin-top-4",
+      href: "/fsm/v9/la/archive/archive"
+    }) }}
+
+    </div>
+
+
+  </div>
+</div>
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
+
+    <div class="govuk-summary-card">
+        <div class="govuk-summary-card__title-wrapper">
+          <h2 class="govuk-summary-card__title">
+            Application status
+          </h2>
+        </div>
+        <div class="govuk-summary-card__content">
+          <dl class="govuk-summary-list">
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                <strong class="govuk-tag govuk-tag--purple">
+                    Eligible targeted
+                </strong>
+              </dt>
+              <dd class="govuk-summary-list__value">
+
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                End date
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ endDate }}
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      {% include "/fsm/v9/includes/application-details" %}
+
+
+  </div>
+</div>
+
+
+{% endblock %}
+

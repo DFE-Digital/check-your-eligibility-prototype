@@ -1,5 +1,5 @@
 {% extends "layouts/FSM/v9/layout-fsm-la.html" %}
-{% set pageName = "Children's details added" %}
+{% set pageName = "Free school meals application submitted for Idella Nolan" %}
 
 {% block content %}
 
@@ -15,12 +15,15 @@
       <div class="govuk-notification-banner__content">
         <h3 class="govuk-notification-banner__heading">
           {{ pageName }}
-
+          <!-- fix content is not consistent compared with apply submitted page-->
         </h3>
-        <p> You’ve successfully created a free school meals application for the children of
-        {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}. This school will be able to view this application.</p>
+
+        <p>What should this say?</p>
+
       </div>
     </div>
+
+    <!-- fix test uses the panel rather than banner - which is correct -->
 
 
     <h2 class="govuk-heading-l">
@@ -32,6 +35,7 @@
         <tr class="govuk-table__row">
           <th class="govuk-table__header">Child</th>
           <th class="govuk-table__header">School</th>
+          <!-- fix should we take out end date as not relevant here -->
           <th class="govuk-table__header">End date</th>
           <th class="govuk-table__header">Status</th>
           <th class="govuk-table__header">Reference</th>
@@ -52,11 +56,11 @@
           </td>
 
           <td class="govuk-table__cell">
-            31 August 2027
+
           </td>
 
           <td class="govuk-table__cell">
-            <strong class="govuk-tag govuk-tag--green">Eligible expanded</strong>
+            <strong class="govuk-tag govuk-tag--yellow">Upload evidence</strong>
           </td>
 
           <td class="govuk-table__cell">
@@ -67,18 +71,11 @@
     </table>
 
 
-     {% include "/fsm/v9/includes/tiers-explainer" %}
 
-
+    <!--fix unsure what the correct content is for an LA - should it not link straight to the record-->
     <h2 class="govuk-heading-m">What to do next</h2>
 
-    <p class="govuk-body">
-
-      <a href="" class="govuk-link" onclick="printPage()">Print the result</a>
-      to give to the parent or guardian as a record of the reference numbers.
-    </p>
-
-
+    <p>WHAT SHOULD THIS SAY FOR AN LA?</p>
 
     {{ govukButton({
         text: "Run another check",
