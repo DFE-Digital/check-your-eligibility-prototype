@@ -1,4 +1,5 @@
 {
+  "name": "check-your-eligibility-prototype",
   "scripts": {
     "build": "node scripts/build-assets.js",
     "dev": "govuk-prototype-kit dev",
