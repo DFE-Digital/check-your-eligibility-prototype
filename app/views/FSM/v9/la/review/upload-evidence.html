@@ -1,0 +1,54 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName="Add supporting evidence" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+
+        <!-- fix can we align further with upload page after you've done a check -->
+
+        <h1 class="govuk-heading-l">{{pageName}}</h1>
+        <p class="govuk-body">You will need to attach supporting evidence for this application..</p>
+        <p>
+          View <a href="" class="govuk-link">guidance about supporting evidence (opens in a new window)</a>.
+        </p>
+        <div class="govuk-section-break--l">
+
+        <form action="" method="post">
+
+          <div class="govuk-form-group">
+            <label class="govuk-label" for="file-upload-1">
+              Upload a file
+            </label>
+            <div
+              class="govuk-drop-zone"
+              data-module="govuk-file-upload">
+              <input class="govuk-file-upload" id="file-upload-1" name="fileUpload1" type="file">
+            </div>
+          </div>
+
+          <div class="govuk-button-group">
+
+          <!-- fix not totally sure where this button should go and should the next page have a success banner-->
+
+          {{govukButton({
+          text: "Attach evidence",
+          href: "/fsm/v9/la/applications/review-evidence"
+          })}}
+
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+    {% endblock %}

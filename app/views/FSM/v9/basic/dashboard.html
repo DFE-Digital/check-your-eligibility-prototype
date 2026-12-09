@@ -1,0 +1,68 @@
+{% extends "layouts/FSM/v9/layout-fsm-basic.html" %}
+{% set pageName="Cheshire East" %}
+
+
+
+{% block content %}
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-full">
+
+      <span class="govuk-caption-l">{{pageName}}</span>
+      <h1 class="govuk-heading-l">Manage eligibility for free school meals</h1>
+
+      <div class="dfe-grid-container">
+        <div class="dfe-card">
+          <div class="dfe-card-container">
+            <h3 class="govuk-heading-m">
+              <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+                href="/fsm/v9/basic/check/enter-details">Run a check for one parent or guardian</a>
+            </h3>
+            <p>Run an eligibility check for one parent or guardian.</p>
+          </div>
+        </div>
+        <div class="dfe-card">
+          <div class="dfe-card-container">
+            <h2 class="govuk-heading-m">
+              <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+                href="/fsm/v9/basic/batch/upload">Run a batch check</a>
+            </h2>
+            <p>Run an eligibility check for multiple parents or guardians.</p>
+          </div>
+        </div>
+
+        <div class="dfe-card">
+          <div class="dfe-card-container">
+            <h2 class="govuk-heading-m">
+              <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+                href="/fsm/v9/basic/report/reports">Reports</a>
+            </h2>
+            <p>Generate reports and view recent checks carried out using this service.</p>
+          </div>
+        </div>
+
+        <div class="dfe-card">
+          <div class="dfe-card-container">
+            <h2 class="govuk-heading-m">
+              <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header" href="/fsm/v9/basic/guidance/guidance">Guidance</a>
+            </h2>
+            <p>Read guidance on using this service, completing checks and reviewing evidence.</p>
+          </div>
+        </div>
+
+        <div class="dfe-card">
+          <div class="dfe-card-container">
+            <h2 class="govuk-heading-m">
+              <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+                href="/fsm/v9/basic/guidance/download-pdf">Download PDF form</a>
+            </h2>
+            <p>Download an eligibility form for parents to complete.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+</div>
+
+
+{% endblock %}

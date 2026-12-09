@@ -1,0 +1,63 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName="Request more evidence from Alex Johnson"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-l">{{pageName}}</h1>
+
+        <form method="post" action="/fsm/v9/la/review/requested">
+
+
+          {% from "govuk/components/textarea/macro.njk" import govukTextarea %}
+
+          {{ govukTextarea({
+            name: "request",
+            id: "request",
+            label: {
+              text: "Give a reason for requesting more evidence",
+              classes: "govuk-label--m",
+              isPageHeading: false
+            },
+            hint: {
+              text: "Do not include personal or financial information like the child's name, parent's National Insurance
+              number or statement details."
+            }
+          }) }}
+
+          <div class="govuk-warning-text">
+            <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+            <strong class="govuk-warning-text__text">
+                <span class="govuk-visually-hidden">Warning</span>
+                Parents and guardians can request access to the reason for declining their application as
+                part of a Freedom of Information request.
+            </strong>
+          </div>
+
+          <div class="govuk-button-group">
+            <button type="submit" class="govuk-button" data-module="govuk-button">
+              Submit request
+            </button>
+
+              {{ govukButton({
+                text: "Cancel",
+                classes: "govuk-button--secondary",
+                href: "javascript:window.history.back()"
+              }) }}
+          </div>
+      </form>
+
+  </div>
+</div>
+
+{% endblock %}
+

@@ -1,0 +1,45 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+
+
+{% set pageName="Record for Emily Johnson has been archived" %}
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <div class="govuk-panel govuk-panel--confirmation">
+      <h1 class="govuk-panel__title">
+        More evidence requested
+      </h1>
+
+      <div class="govuk-panel__body">
+        Application reference number<br><strong>44455453</strong>
+      </div>
+      <br>
+      <div class="govuk-panel__body">
+        Requested on {{ "today" | govukDate }}
+      </div>
+    </div>
+    <hr class="govuk-section-break govuk-section-break--m govuk-section-break">
+
+    <h2 class="govuk-heading-m">What happens next</h2>
+    <!-- fix not sure what content is meant to display here test and v8-4 are difference-->
+    <p class="govuk-body">
+      The school will receive a notification that the review needs more evidence to support the application.</p>
+
+    <p>They need to upload the evidence to the pupil record or send it directly to you by email.</p>
+
+    <br>
+    <p class="govuk-body">
+      <a class="govuk-link" href="review-list"> Review more applications</a>
+    </p>
+
+  </div>
+</div>
+
+
+
+{% endblock %}

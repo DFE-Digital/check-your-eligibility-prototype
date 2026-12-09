@@ -509,6 +509,42 @@ else {
 }
 })
 
+// FSM v9 Basic eligibility results
+
+router.post('/fsm/v9/basic/check/outcomes/eligible-expanded', function(req, res) {
+
+var NINumber = req.session.data['nationalInsuranceNumber']
+if (NINumber == "NA123456A"){
+    res.redirect("/fsm/v9/basic/check/outcomes/eligible-targeted")
+}
+
+if (NINumber == "PN123456A"){
+    res.redirect("/fsm/v9/basic/check/outcomes/not-eligible")
+}
+
+else {
+    res.redirect("/fsm/v9/basic/check/outcomes/eligible-expanded")
+}
+})
+
+// FSM v9 parent eligibility results
+
+router.post('/fsm/v9/parent/check/outcomes/eligible-expanded', function(req, res) {
+
+var NINumber = req.session.data['ni-number-entered']
+if (NINumber == "NA123456A"){
+    res.redirect("/fsm/v9/parent/check/outcomes/eligible-targeted")
+}
+
+if (NINumber == "PN123456A"){
+    res.redirect("/fsm/v9/parent/check/outcomes/not-eligible")
+}
+
+else {
+    res.redirect("/fsm/v9/parent/check/outcomes/eligible-expanded")
+}
+})
+
 
 // FSM v8-1 family eligibility results
 
@@ -592,23 +628,7 @@ else {
 })
 
 
-// FSM v9 parent eligibility results
 
-router.post('/fsm/v9/parent/check/outcomes/eligible-expanded', function(req, res) {
-
-var NINumber = req.session.data['ni-number-entered']
-if (NINumber == "NA123456A"){
-    res.redirect("/fsm/v9/parent/check/outcomes/eligible-targeted")
-}
-
-if (NINumber == "PN123456A"){
-    res.redirect("/fsm/v9/parent/check/outcomes/not-eligible")
-}
-
-else {
-    res.redirect("/fsm/v9/parent/check/outcomes/eligible-expanded")
-}
-})
 
 
 

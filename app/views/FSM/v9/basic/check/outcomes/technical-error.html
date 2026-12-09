@@ -1,0 +1,38 @@
+{% extends "/layouts/fsm/v9/layout-fsm-basic.html" %}
+
+{% block pageTitle %}
+  Check failed
+{% endblock %}
+
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+   <div class="govuk-notification-banner" role="region" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+      <div class="govuk-notification-banner__header">
+        <h1 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+          Check failed
+        </h1>
+      </div>
+      <div class="govuk-notification-banner__content">
+        <p class="govuk-notification-banner__heading">There's been a system error</p>
+        <p>You can report the details of this error to us so that our support team can help.  </p>
+      </div>
+    </div>
+
+    <h2 class="govuk-heading-m">How to report this error </h2>
+
+    <p>Copy the following details and send them to our team using the <a href="https://customerhelpportal.education.gov.uk/">Customer Help Portal</a>.</p>
+
+    <p>Correlation ID: 000a2732-f100-4346-99e3-768a29378ee6</p>
+
+    <p>Error code: TE201</p>
+
+    <p>Please copy and paste the details rather than sending a screenshot.</p>
+
+  </div>
+</div>
+
+{% endblock %}

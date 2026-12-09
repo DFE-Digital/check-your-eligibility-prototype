@@ -1,0 +1,44 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+{% set pageName="Approve this application"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-l">{{pageName}}?</h1>
+
+        <p> The parent or guardian will receive support towards <strong> {{ data['tier'] }} free school meals </strong> if you approve this application.</p>
+
+        {% from "govuk/components/button/macro.njk" import govukButton %}
+
+        <div class="govuk-button-group">
+          {{ govukButton({
+            text: "Approve now",
+            href: "/fsm/v9/la/review/approved"
+          }) }}
+
+          <!-- fix not sure what this button label is meant to be test says return to record, v8-4 says review later-->
+
+           {{ govukButton({
+            text: "Cancel",
+            classes: "govuk-button--secondary",
+            href: "javascript:window.history.back()"
+          }) }}
+
+
+        </div>
+
+
+  </div>
+</div>
+
+{% endblock %}
+

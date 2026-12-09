@@ -1,0 +1,49 @@
+{% extends "layouts/FSM/v9/layout-fsm-la.html" %}
+
+
+
+{% set pageName="Record for Emily Johnson has been archived" %}
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <div class="govuk-panel govuk-panel--confirmation">
+      <h1 class="govuk-panel__title">
+        Application approved for {{ data['tier'] }} free school meals
+      </h1>
+
+      <div class="govuk-panel__body">
+        Application reference number<br><strong>44455453</strong>
+      </div>
+      <br>
+      <div class="govuk-panel__body">
+        End date<br><strong>31 July 2027</strong>
+      </div>
+      <br>
+      <div class="govuk-panel__body">
+           <!-- fix what does requested mean - should it say approve? -->
+        Requested on {{ "today" | govukDate }}
+      </div>
+    </div>
+    <hr class="govuk-section-break govuk-section-break--m govuk-section-break">
+
+    <h2 class="govuk-heading-m">What happens next</h2>
+    <!-- fix not sure what content is meant to display her -->
+    <p class="govuk-body">
+      The school will receive a notification to finalise the application and add the details to their
+      Management Information System (MIS). </p>
+
+    <br>
+    <p class="govuk-body">
+      <a class="govuk-link" href="review-list"> Review more applications</a>
+    </p>
+
+  </div>
+</div>
+
+
+
+{% endblock %}
