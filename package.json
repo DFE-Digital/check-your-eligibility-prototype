@@ -24,5 +24,8 @@
   },
   "devDependencies": {
     "@faker-js/faker": "^9.3.0"
+  },
+  "allowScripts": {
+    "hmrc-frontend@6.97.0": true
   }
 }
