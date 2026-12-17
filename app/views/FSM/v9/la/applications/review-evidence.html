@@ -22,9 +22,7 @@
 
 {% block content %}
 
-<!-- fix review application status card - could turn into application details, move reference up, add submitted on date, and improve status line -->
 
-<!-- fix I have removed manage record dropdown button as the other options don't seem relevant anymore-->
 
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-one-half">
@@ -110,17 +108,6 @@
               </dd>
             </div>
 
-            <!-- fix old prototype has evidence status row, but I don't know what this is for so I've hidden it
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Evidence status
-              </dt>
-              <dd class="govuk-summary-list__value">
-                {{nationalInsurance}}
-              </dd>
-            </div>
-            -->
-
           </dl>
         </div>
       </div>
@@ -153,14 +140,17 @@
               value: "decline",
               text: "Decline application",
               value: "decline~/fsm/v9/la/review/decline"
-            },
+            }
+          ]
+        }) }}
+
+        <!-- ,
             {
               value: "more",
               text: "Request more evidence",
               value: "request~/fsm/v9/la/review/request-more"
             }
-          ]
-        }) }}
+              -->
 
 
           <div class="govuk-button-group">

@@ -14,20 +14,64 @@
       <h1 class="govuk-panel__title">
         Application approved for {{ data['tier'] }} free school meals
       </h1>
-
+       <!--
       <div class="govuk-panel__body">
-        Application reference number<br><strong>44455453</strong>
+        Reference number<br><strong>44455453</strong>
       </div>
       <br>
       <div class="govuk-panel__body">
         End date<br><strong>31 July 2027</strong>
       </div>
       <br>
+      -->
       <div class="govuk-panel__body">
-           <!-- fix what does requested mean - should it say approve? -->
-        Requested on {{ "today" | govukDate }}
+        Approved on {{ "today" | govukDate }}
       </div>
+
     </div>
+
+    <h2 class="govuk-heading-m govuk-!-margin-top-7">
+      Application record for {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}
+    </h2>
+
+   <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th class="govuk-table__header">Child</th>
+          <th class="govuk-table__header">School</th>
+          <th class="govuk-table__header">End date</th>
+          <th class="govuk-table__header">Status</th>
+          <th class="govuk-table__header">Reference</th>
+        </tr>
+      </thead>
+
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell">
+            {{ data["person"][0]["first_name"] or "Christina" }}
+            {{ data["person"][0]["last_name"] or data["parent-surname"] or "Nolan" }}
+          </td>
+
+          <td class="govuk-table__cell">
+            {{ data["school-picker"] or data["ch1-school"] or "Greenwood Primary School" }}<br>
+            Hoddesdon<br>
+            EN11 8JY
+          </td>
+
+          <td class="govuk-table__cell">
+            31 August 2027
+          </td>
+
+          <td class="govuk-table__cell">
+            <strong class="govuk-tag govuk-tag--green">Eligible expanded</strong>
+          </td>
+
+          <td class="govuk-table__cell">
+            44455453
+          </td>
+        </tr>
+      </tbody>
+    </table>
     <hr class="govuk-section-break govuk-section-break--m govuk-section-break">
 
     <h2 class="govuk-heading-m">What happens next</h2>

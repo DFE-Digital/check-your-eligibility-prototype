@@ -1,0 +1,32 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName="Search for a child record"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-full">
+        <h1 class="govuk-heading-l">{{pageName}}</h1>
+
+        <p>Some sort of test about transfers IN</p>
+
+  
+
+          {{ govukButton({
+            text: "View transferred records",
+            href: "transferred-out"
+          }) }}
+
+
+  </div>
+</div>
+
+{% endblock %}
+
