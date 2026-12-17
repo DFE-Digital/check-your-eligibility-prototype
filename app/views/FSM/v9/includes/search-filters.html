@@ -62,63 +62,32 @@
               Submission date
             ---------------------------------------------------- #}
 
-            <!-- fix application records don't show submitted date in test, should we update to include. Also what counts as academic year -->
-
-            {% set dateHtml %}
-            <div class="govuk-form-group">
-              {{ govukDateInput({
-                id: "submission-date-from",
-                name: "submissionDateFrom",
-                fieldset: {
-                  legend: {
-                    text: "From",
-                    classes: "govuk-fieldset__legend--s"
-                  }
-                }
-              }) }}
-            </div>
-            <div class="govuk-form-group">
-              {{ govukDateInput({
-                id: "submission-date-to",
-                name: "submissionDateTo",
-                fieldset: {
-                  legend: {
-                    text: "To",
-                    classes: "govuk-fieldset__legend--s"
-                  }
-                }
-              }) }}
-            </div>
-
-            {% endset -%}
-
             {{ govukRadios({
+              classes: "govuk-radios--small",
               name: "custom-date-range",
               fieldset: {
                 legend: {
-                  text: "Submission date range",
-                  isPageHeading: true,
+                  text: "Date submitted range",
+                  isPageHeading: false,
                   classes: "govuk-fieldset__legend--s"
                 }
               },
-              hint: {
-                text: "Select one option"
-              },
               items: [
                 {
-                  value: "date-range",
-                  text: "Enter a date range",
-                  conditional: {
-                    html: dateHtml
-                  }
+                  value: "month",
+                  text: "Current month to date"
                 },
                 {
-                  value: "current",
-                  text: "Current academic year"
+                  value: "year",
+                  text: "Last 3 months"
                 },
                 {
-                  value: "previous",
-                  text: "Previous academic year"
+                  value: "year",
+                  text: "Last 6 months"
+                },
+                {
+                  value: "year",
+                  text: "Last year"
                 }
               ]
             }) }}
@@ -136,18 +105,11 @@
               classes: "govuk-checkboxes--small",
               fieldset: {
                 legend: {
-                  text: "Funding status",
+                  text: "Eligibility status",
                   classes: "govuk-fieldset__legend--s"
                 }
               },
-              hint: {
-                text: "Select one or more options"
-              },
               items: [
-              {
-                  value: "not-entitled",
-                  text: "Not eligible"
-                },
                 {
                   value: "eligible-targeted",
                   text: "Eligible targeted"
@@ -155,10 +117,6 @@
                 {
                   value: "eligible-expanded",
                   text: "Eligible expanded"
-                },
-                  {
-                  value: "eligible-2025-2026",
-                  text: "Eligible (2025-2026)"
                 },
                 {
                   value: "receiving-expanded-fsm",
@@ -168,9 +126,14 @@
                   value: "receiving-targeted-fsm",
                   text: "Receiving targeted FSM"
                 },
+                
                 {
-                  value: "receiving-entitlement-2025-2026",
-                  text: "Receiving entitlement (2025-2026)"
+                  value: "reviewed-not-entitled",
+                  text: "Not eligible after review"
+                },
+                {
+                  value: "expired",
+                  text: "Expired"
                 }
 
                 ]
@@ -188,9 +151,6 @@
                   classes: "govuk-fieldset__legend--s"
                 }
               },
-              hint: {
-                text: "Select one or more options"
-              },
               items: [
 
                 {
@@ -200,10 +160,6 @@
                 {
                   value: "sent-for-review",
                   text: "Review application"
-                },
-                {
-                  value: "reviewed-not-entitled",
-                  text: "Not eligible after review"
                 }
 
               ]
@@ -212,6 +168,7 @@
             {% endset -%}
 
             {{ govukRadios({
+              classes: "govuk-radios--small",
               name: "custom-application-type",
               fieldset: {
                 legend: {
@@ -220,9 +177,7 @@
                   classes: "govuk-fieldset__legend--s"
                 }
               },
-              hint: {
-                text: "Select one option"
-              },
+
               items: [
                 {
                   value: "active",

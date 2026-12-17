@@ -25,18 +25,26 @@
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-full">
 
-    <!-- fix think this UI could be improved - shouldn't use error summary box for this kind of status -->
 
-    <div class="govuk-error-summary" data-module="govuk-error-summary">
-      <div role="alert">
-        <h2 class="govuk-error-summary__title">
-          This record has been archived
-        </h2>
-        <div class="govuk-error-summary__body">
-          <p>You can no longer make changes to this record.</p>
+       {% if (data['archive'] == "success") %}
+
+         <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+            <div class="govuk-notification-banner__header">
+                <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+                Success
+                </h2>
+            </div>
+            <div class="govuk-notification-banner__content">
+                    <h3 class="govuk-notification-banner__heading">
+                     Record archived
+                    </h3>
+            </div>
         </div>
-      </div>
-    </div>
+
+
+      {% else %}
+
+      {% endif %}
 
   </div>
 </div>

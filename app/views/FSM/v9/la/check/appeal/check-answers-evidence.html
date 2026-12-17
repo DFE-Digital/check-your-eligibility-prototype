@@ -16,6 +16,27 @@
 
     <div class="govuk-summary-card">
       <div class="govuk-summary-card__title-wrapper">
+        <h2 class="govuk-summary-card__title">Eligibility details</h2>
+      </div>
+
+      <div class="govuk-summary-card__content">
+        <dl class="govuk-summary-list">
+
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">Status</dt>
+            <dd class="govuk-summary-list__value">
+              <strong class="govuk-tag {{ 'govuk-tag--blue' }}">
+                {{ "Review application" }}
+              </strong>
+            </dd>
+          </div>
+
+        </dl>
+      </div>
+    </div>
+
+    <div class="govuk-summary-card">
+      <div class="govuk-summary-card__title-wrapper">
         <h2 class="govuk-summary-card__title">Parent or guardian details</h2>
       </div>
 
@@ -23,7 +44,7 @@
         <dl class="govuk-summary-list">
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Name</dt>
+            <dt class="govuk-summary-list__key">Parent or guardian name</dt>
             <dd class="govuk-summary-list__value">
               {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}
             </dd>
@@ -56,33 +77,11 @@
       </div>
     </div>
 
-    <!-- fix the eligibility details card is not in test, so I've hidden it here
-
-    <div class="govuk-summary-card">
-      <div class="govuk-summary-card__title-wrapper">
-        <h2 class="govuk-summary-card__title">Eligibility details</h2>
-      </div>
-
-      <div class="govuk-summary-card__content">
-        <dl class="govuk-summary-list">
-
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Status</dt>
-            <dd class="govuk-summary-list__value">
-              <strong class="govuk-tag {{ 'govuk-tag--blue' }}">
-                {{ "Review needed" }}
-              </strong>
-            </dd>
-          </div>
-
-        </dl>
-      </div>
-    </div>
-
--->
 
 
-<!-- fix not sure what content is correct here - prototype or test -->
+
+
+
 
      <div class="govuk-summary-card">
       <div class="govuk-summary-card__title-wrapper">
@@ -100,7 +99,7 @@
         <dl class="govuk-summary-list">
 
           <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">Name</dt>
+            <dt class="govuk-summary-list__key">Child name</dt>
             <dd class="govuk-summary-list__value">
               {{ data["person"][0]["first_name"] or "Christina" }}
               {{ data["person"][0]["last_name"] or "Nolan" }}

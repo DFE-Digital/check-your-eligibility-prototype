@@ -22,9 +22,6 @@
 
 {% block content %}
 
-<!-- fix review application status card - could turn into application details, move reference up, add submitted on date, and improve status line -->
-
-<!-- fix I have removed manage record dropdown button as the other options don't seem relevant anymore-->
 
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-one-half">
@@ -108,23 +105,59 @@
               </dd>
             </div>
 
-            <!-- fix old prototype has evidence status row, but I don't know what this is for so I've hidden it
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Evidence status
-              </dt>
-              <dd class="govuk-summary-list__value">
-
-              </dd>
-            </div>
-
-            -->
-
           </dl>
         </div>
       </div>
 
+       <form method="post" action="/fsm/v9/la/review/approve">
+        {{ govukRadios({
+          name: "decision",
+          fieldset: {
+            legend: {
+              text: "Record a decision",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--m"
+            }
+          },
+          hint: {
+            text: "View the supporting evidence before making a decision."
+          },
+          items: [
+            {
+              value: "approve-targeted",
+              text: "Approve for targeted free school meals",
+              value: "targeted~/fsm/v9/la/review/approve?tier=targeted"
+            },
+            {
+              value: "approve-expanded",
+              text: "Approve for expanded free school meals",
+              value: "expanded~/fsm/v9/la/review/approve?tier=expanded"
+            },
+            {
+              value: "decline",
+              text: "Decline application",
+              value: "decline~/fsm/v9/la/review/decline"
+            }
+          ]
+        }) }}
 
+        <!-- ,
+            {
+              value: "more",
+              text: "Request more evidence",
+              value: "request~/fsm/v9/la/review/request-more"
+            }
+              -->
+
+
+          <div class="govuk-button-group">
+            <button type="submit" class="govuk-button" data-module="govuk-button">
+              Save and continue
+            </button>
+
+              <a class="govuk-link" href="fsm/v9/la/review/review-list">Return to review list</a>
+          </div>
+      </form>
 
 
   </div>

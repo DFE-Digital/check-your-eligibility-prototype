@@ -1,0 +1,55 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName="Manage transfers"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-full">
+        <h1 class="govuk-heading-l">{{pageName}}</h1>
+
+        <p>Some sort of test about transfers IN</p>
+
+          <div class="dfe-grid-container">
+            <div class="dfe-card">
+              <div class="dfe-card-container">
+                <h3 class="govuk-heading-m">
+                  <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+                    href="search">Transfer a child to your school</a>
+                  </h2>
+                  <p>Transfer a child record to your school from another school.</p>
+              </div>
+            </div>
+            <div class="dfe-card">
+              <div class="dfe-card-container">
+                <h2 class="govuk-heading-m">
+                  <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+                    href="">Create a batch transfer</a>
+                </h2>
+                <p>Transfer multiple child records to your school. For example a Year 6 group joining a secondary school.</p>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="govuk-heading-m">Transferred to other schools</h2>
+
+          <p>View child records that have been transferred from your school to other schools. </p>
+
+          {{ govukButton({
+            text: "View transferred records",
+            href: "transferred-out"
+          }) }}
+
+
+  </div>
+</div>
+
+{% endblock %}
+

@@ -1,0 +1,122 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName="Transferred to other schools"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-full">
+        <h1 class="govuk-heading-l">{{pageName}}</h1>
+
+        <p>Contact the school or academy if you think a transfer has been made in error. </p>
+
+        <p class="govuk-!-margin-bottom-8">You can always transfer the child record back... how to word this</p>
+
+        <table class="govuk-table">
+          <caption class="govuk-table__caption govuk-table__caption--m">Showing 4 records transferred in the last 6 months</caption>
+          <thead class="govuk-table__head">
+            <tr class="govuk-table__row">
+              <th scope="col" class="govuk-table__header">
+                Reference
+              </th>
+              <th scope="col" class="govuk-table__header">
+                Child name
+              </th>
+              <!-- would we need child date of birth to help distinguish children with similar names?-->
+              <th scope="col" class="govuk-table__header">
+                New school or academy
+              </th>
+              <th scope="col" class="govuk-table__header">
+                Reason for transfer
+              </th>
+              <th scope="col" class="govuk-table__header">
+                Date transferred
+              </th>
+
+            </tr>
+          </thead>
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">43110481</td>
+              <td class="govuk-table__cell">
+                Sophia Turner
+              </td>
+              <td class="govuk-table__cell">
+                St James School
+              </td>
+
+              <td class="govuk-table__cell">
+                Child has already started at your school
+              </td>
+              <td class="govuk-table__cell">
+                30 November 2026
+              </td>
+            </tr>
+
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">43110479</td>
+              <td class="govuk-table__cell">
+                Amelia Reed
+              </td>
+              <td class="govuk-table__cell">
+                Kingsway Secondary
+              </td>
+
+              <td class="govuk-table__cell">
+                Child is due to move to your school
+              </td>
+              <td class="govuk-table__cell">
+                8 November 2026
+              </td>
+            </tr>
+
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">43110475</td>
+              <td class="govuk-table__cell">
+                Noah Wilson
+              </td>
+              <td class="govuk-table__cell">
+                Greenfield Academy
+              </td>
+              <td class="govuk-table__cell">
+                Child is incorrectly linked to Co-op Academy
+              </td>
+              <td class="govuk-table__cell">
+                25 October 2026
+              </td>
+            </tr>
+
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">43110474</td>
+              <td class="govuk-table__cell">
+                Isla Clark
+              </td>
+              <td class="govuk-table__cell">
+                Northfield Primary
+              </td>
+
+              <td class="govuk-table__cell">
+                Child has already started at your school
+              </td>
+              <td class="govuk-table__cell">
+                13 September 2026
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+
+         <p><a href="">Download list as csv</a></p>
+
+  </div>
+</div>
+
+{% endblock %}
+

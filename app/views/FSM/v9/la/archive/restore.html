@@ -25,14 +25,10 @@
 
         {% from "govuk/components/button/macro.njk" import govukButton %}
 
-        <!-- fix test does not have this restore confirm screen -->
-
-        <!-- fix test does not show any kind of success banner for restoring applications. v8-4 shows a success banner on pending applications page, which I think is incorrect so not including here-->
-
         <div class="govuk-button-group">
           {{ govukButton({
             text: "Restore now",
-            href: "/fsm/v9/la/applications/eligible-expanded"
+            href: "/fsm/v9/la/applications/eligible-expanded?restore=success"
           }) }}
 
           {{ govukButton({
