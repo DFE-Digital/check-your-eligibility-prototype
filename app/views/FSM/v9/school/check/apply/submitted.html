@@ -1,0 +1,90 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName = "Children's details added" %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+     <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+      <div class="govuk-notification-banner__header">
+        <h1 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+          Success
+        </h1>
+      </div>
+      <div class="govuk-notification-banner__content">
+        <h3 class="govuk-notification-banner__heading">
+          {{ pageName }}
+
+        </h3>
+        <p> You’ve successfully created a free school meals application for the children of
+        {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}.</p>
+      </div>
+    </div>
+
+
+    <h2 class="govuk-heading-l">
+      Application record for {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}
+    </h2>
+
+    <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th class="govuk-table__header">Child</th>
+          <th class="govuk-table__header">End date</th>
+          <th class="govuk-table__header">Status</th>
+          <th class="govuk-table__header">Reference</th>
+        </tr>
+      </thead>
+
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell">
+            {{ data["person"][0]["first_name"] or "Christina" }}
+            {{ data["person"][0]["last_name"] or data["parent-surname"] or "Nolan" }}
+          </td>
+
+          <td class="govuk-table__cell">
+            31 August 2027
+          </td>
+
+          <td class="govuk-table__cell">
+            <strong class="govuk-tag govuk-tag--green">Eligible expanded</strong>
+          </td>
+
+          <td class="govuk-table__cell">
+            44455453
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+
+     {% include "/fsm/v9/includes/tiers-explainer" %}
+
+
+    <h2 class="govuk-heading-m">What to do next</h2>
+
+    <!--fix - content below looks a bit outdated could link directly to record-->
+
+    <p class="govuk-body">
+      As these children are entitled to free school meals, you'll now need to add details of their application to your own system before finalising.
+    </p>
+
+    <p>Go to <a href="/fsm/v9/school/finalise/finalise-list">Add applications to your MIS</a> and follow the instructions there.</p>
+
+
+  </div>
+</div>
+
+<script>
+  function printPage() {
+      window.print();  // This will open the print dialog
+  }
+</script>
+
+{% endblock %}
+
+
+
+

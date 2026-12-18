@@ -1,0 +1,85 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+
+
+
+{% set pageName="Record for Emily Johnson has been archived" %}
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <div class="govuk-panel govuk-panel--confirmation">
+      <h1 class="govuk-panel__title">
+        Application approved for {{ data['tier'] }} free school meals
+      </h1>
+       <!--
+      <div class="govuk-panel__body">
+        Reference number<br><strong>44455453</strong>
+      </div>
+      <br>
+      <div class="govuk-panel__body">
+        End date<br><strong>31 July 2027</strong>
+      </div>
+      <br>
+      -->
+      <div class="govuk-panel__body">
+        Approved on {{ "today" | govukDate }}
+      </div>
+
+    </div>
+
+    <h2 class="govuk-heading-m govuk-!-margin-top-7">
+      Application record for {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}
+    </h2>
+
+   <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th class="govuk-table__header">Child</th>
+          <th class="govuk-table__header">End date</th>
+          <th class="govuk-table__header">Status</th>
+          <th class="govuk-table__header">Reference</th>
+        </tr>
+      </thead>
+
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell">
+            {{ data["person"][0]["first_name"] or "Christina" }}
+            {{ data["person"][0]["last_name"] or data["parent-surname"] or "Nolan" }}
+          </td>
+
+          <td class="govuk-table__cell">
+            31 August 2027
+          </td>
+
+          <td class="govuk-table__cell">
+            <strong class="govuk-tag govuk-tag--green">Eligible expanded</strong>
+          </td>
+
+          <td class="govuk-table__cell">
+            44455453
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <hr class="govuk-section-break govuk-section-break--m govuk-section-break">
+
+    <h2 class="govuk-heading-m">What happens next</h2>
+    <!-- fix not sure what content is meant to display her -->
+    <p class="govuk-body">
+      Add the details of the application to your management information system (MIS).</p>
+
+    <br>
+    <p class="govuk-body">
+      <a class="govuk-link" href="review-list"> Review more applications</a>
+    </p>
+
+  </div>
+</div>
+
+
+
+{% endblock %}

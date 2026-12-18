@@ -1,0 +1,36 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+
+{% set pageName="How to complete checks when the parent or guardian is an asylum seeker" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <h1 class="govuk-heading-l"> {{pageName}}
+    </h1>
+
+      <p>Some parents who are claiming asylum are eligible for free school meals under separate eligibility criteria.</p>
+
+      <p>You can check the eligibility of an applicant with an asylum support reference number (formerly NASS number) within this service.
+         To do this, enter their asylum support reference number when you run a single or batch check.</p>
+
+      <p>Schools should contact their local authority to arrange an offline check for families seeking asylum who cannot be verified through the online system.</p>
+
+     <h3 class="govuk-heading-m" id="further-assistance">Help and support</h3>
+
+      <p>For further help and support, contact our support team using the <a href="https://customerhelpportal.education.gov.uk/" class="govuk-link">Customer help portal</a>.</p>
+
+
+  </div>
+</div>
+{% endblock %}

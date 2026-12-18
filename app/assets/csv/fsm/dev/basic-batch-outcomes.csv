@@ -1,0 +1,6 @@
+﻿Parent Last Name,Parent Date of Birth,Parent National Insurance number,Parent asylum support reference number,Outcome,Eligibility End Date,Reference (optional),Error code,Correlation ID
+TESTER,11/11/00,NE123456C,,Eligible expanded,7/31/27,,,
+TESTER,12/11/00,NA123456C,,Eligible targeted,7/31/27,,,
+TESTER,11/11/00,PN123456C,,Not eligible at time of check,,,,
+TESTER,11/11/00,RA123456C,,Information does not match records,,,,
+TESTER,11/11/00,XX123456C,,System error,,,TE201,00039a45745b-238754nv96-37dfn54
