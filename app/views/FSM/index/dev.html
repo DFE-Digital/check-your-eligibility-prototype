@@ -79,7 +79,7 @@
             <!--
             <tr class="govuk-table__row">
             <td class="govuk-table__cell"><a href="">Start page</a></td>
-            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag">Missing</strong></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag"></strong></td>
             -->
           </tr>
           <tr class="govuk-table__row">
@@ -195,8 +195,8 @@
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
-              <td class="govuk-table__cell"><a href="">Batch check template CSV</a></td>
-              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag">Missing</strong></td>
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/la-enhanced-batch-template.csv">Batch check template CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
           </tbody>
         </table>
@@ -211,8 +211,8 @@
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
-              <td class="govuk-table__cell"><a href="">Batch check results CSV</a></td>
-              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag">Missing</strong></td>
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/la-enhanced-batch-outcomes.csv">Batch check results CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <td class="govuk-table__cell"><a href="/fsm/v9/la/batch/history">View batch results and create applications</a></td>
@@ -268,6 +268,7 @@
               <td class="govuk-table__cell"><a href="/fsm/v9/la/review/declined">Application declined</a></td>
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
+            <!--
             <tr class="govuk-table__row">
               <td class="govuk-table__cell"><a href="/fsm/v9/la/review/request-more">Request more evidence</a></td>
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
@@ -276,6 +277,7 @@
               <td class="govuk-table__cell"><a href="/fsm/v9/la/review/requested">More evidence requested</a></td>
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
+            -->
           </tbody>
         </table>
 
@@ -621,6 +623,377 @@
       <div class="govuk-tabs__panel govuk-tabs__panel--hidden" id="school">
         <h2 class="govuk-heading-l">Schools</h2>
 
+
+         <!--dashboard-->
+
+         <h3>Dashboard</h3>
+
+        <table class="govuk-table ">
+          <tbody class="govuk-table__body">
+            <!--
+            <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="">Start page</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag"></strong></td>
+            -->
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/dashboard">Dashboard</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          </tbody>
+        </table>
+
+        <!--run a check-->
+
+         <h3>Run a single check</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/check/enter-details">Run a check</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        <h4 class="govuk-!-margin-bottom-2">Outcomes</h4>
+
+        <table class="govuk-table gov-uk-!-margin-top-0">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/check/outcomes/eligible-expanded">Eligible expanded</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/check/outcomes/eligible-targeted">Eligible targeted</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/check/outcomes/not-eligible">Not eligible</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/check/outcomes/not-found">Not found</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/school/la/check/outcomes/technical-error">Technical error</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        <h4>Create application</h4>
+
+        <table class="govuk-table ">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/apply/child-details">Add children's details</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/apply/check-answers">Check answers</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+           <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/apply/submitted">Application submitted</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          </tbody>
+        </table>
+
+         <!--appeal -->
+
+
+        <h4>Create application with evidence</h4>
+
+        <table class="govuk-table ">
+          <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/appeal/child-details">Add children's details</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/appeal/upload-evidence">Upload evidence</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/appeal/check-answers-evidence">Check answers - with evidence</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/appeal/check-answers-no-evidence">Check answers - no evidence</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+           <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/appeal/submitted-with-evidence">Application submitted - with evidence</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+           <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><a href="/fsm/v9/school/check/appeal/submitted-with-no-evidence">Application submitted - no evidence</a></td>
+            <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+          </tr>
+          </tbody>
+        </table>
+
+         <!--batch check-->
+
+        <h3>Run a batch check</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/batch/upload">Run a batch check</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/school-enhanced-batch-template.csv">Batch check template CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        <h4>Batch checks history</h4>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/batch/history">Batch checks history</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/school-enhanced-batch-outcomes.csv">Batch check results CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/batch/history">View batch results and create applications</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/batch/history?createApplication=success">Applications created</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+
+          </tbody>
+        </table>
+
+         <!--review applications-->
+
+        <h3>Review applications</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/review-list">Review applications</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/upload-evidence">Application - evidence needs uploading</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/upload-evidence">Upload evidence</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/review-evidence">Application - evidence to review</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/evidence">Evidence expanded view</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/approve">Approve application</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/approved">Application approved</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/decline">Decline application</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/declined">Application declined</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <!--
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/request-more">Request more evidence</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/review/requested">More evidence requested</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            -->
+          </tbody>
+        </table>
+
+        <!--search-->
+
+        <h3>Search all records</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/search/search">Search</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        <!--search-->
+
+        <h3>Add applications to MIS</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/finalise/finalise-list">Add applications to your MIS list</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/finalise/finalise">Finalise applications</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/finalise/finalise-list?finalise=success">Applications finalised success</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+          <!--applications-->
+
+        <h3>Applications</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/eligible-expanded">Eligible expanded</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/eligible-targeted">Eligible targeted</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/receiving-expanded">Receiving eligible expanded</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/receiving-targeted">Receiving eligible targeted</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/reviewed-not-eligible">Reviewed - not eligible</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/archived">Archived</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+         <h3>Archive record</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+             <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/archive/archive">Archive application</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/archive?archive=success">Application archived</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+             <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/archive/restore">Restore application</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/applications/eligible-expanded?restore=success">Application restored</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+
+          </tbody>
+        </table>
+
+        <!--guidance-->
+
+        <h3>Guidance</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/guidance">Guidance</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/tiers">Tiers and expansion</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/rechecks">Rechecks</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/batch-check">Running batch checks guidance</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/reviewing-evidence">Reviewing evidence guidance</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/asylum">Asylum seeker guidance</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+
+          </tbody>
+        </table>
+
+
+        <!--pdf -->
+
+        <h3>Download PDF form</h3>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/fsm/v9/school/guidance/download-pdf">Download PDF form</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="/public/pdf/fsm/dev/fsm-form-accessible.pdf">PDF form</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+
+        <!--error messages-->
+
+        <h3>Error messages</h3>
+
+        <table class="govuk-table">
+
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a rel="noreferrer noopener" target="_blank" href="https://educationgovuk.sharepoint.com/:x:/r/sites/SolutionsDevelopmentCentre-ECSdiscovery/Shapurple%20Documents/ECE%20Project%20Team/4.%20User-centpurple%20Design/Content%20Design/Content/Error%20scenarios/Error%20scenario%20tracker.xlsx?d=w4fbeca67abaa431d9e339072f7347fb9&csf=1&web=1&e=uGr6xy&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0">Free school meals error messages spreadsheet (opens in new tab)</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
       </div>
 
       <!--///// MAT /////-->
@@ -712,8 +1085,8 @@
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
-              <td class="govuk-table__cell"><a href="">Batch check template CSV</a></td>
-              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag">Missing</strong></td>
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/basic-batch-template.csv">Batch check template CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
           </tbody>
         </table>
@@ -728,8 +1101,8 @@
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
-              <td class="govuk-table__cell"><a href="">Batch check results CSV</a></td>
-              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag">Missing</strong></td>
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/basic-batch-template.csv">Batch check results CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <td class="govuk-table__cell"><a href="/fsm/v9/basic/batch/delete-batch">Delete batch check</a></td>
@@ -758,8 +1131,8 @@
               <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
-              <td class="govuk-table__cell"><a href="">Report CSV</a></td>
-              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--red long-tag">Missing</strong></td>
+              <td class="govuk-table__cell"><a href="/public/csv/fsm/dev/basic-report.csv">Report CSV</a></td>
+              <td class="govuk-table__cell govuk-!-text-align-right"><strong class="govuk-tag govuk-tag--purple long-tag">In review</strong></td>
             </tr>
             <tr class="govuk-table__row">
               <td class="govuk-table__cell"><a href="/fsm/v9/basic/report/delete-report">Delete report</a></td>

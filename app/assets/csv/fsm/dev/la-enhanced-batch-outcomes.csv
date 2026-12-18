@@ -1,0 +1,6 @@
+﻿Parent First Name,Parent Last Name,Parent Date of Birth,Parent National Insurance number,Parent asylum support reference number,Child First Name,Child Last Name,Child Date of Birth,Child School Urn,Parent Email Address (optional),Outcome,Eligibility End Date,Reference (optional),Error code,Correlation ID
+John,TESTER,1/1/00,NE123456C,,Jay,Smith,1/1/10,150716,parent0@example.com,Eligible expanded,7/31/27,,,
+John,TESTER,2/1/00,NA123456C,,Jay,Smith,2/1/10,150716,parent1@example.com,Eligible targeted,7/31/27,,,
+John,TESTER,3/1/00,PN123456C,,Jay,Smith,3/1/10,150716,parent2@example.com,Not eligible at time of check,,,,
+John,TESTER,4/1/00,RA123456C,,Jay,Smith,4/1/10,150716,parent3@example.com,Information does not match records,,,,
+John,TESTER,5/1/00,XX123456C,,Jay,Smith,5/1/10,150716,parent4@example.com,System error,,,TE201,00039a45745b-238754nv96-37dfn54

@@ -1,0 +1,81 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName="Didsbury Road Primary School" %}
+{% set Service="Manage eligibility for free school meals" %}
+
+
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-full">
+      <span class="govuk-caption-l">{{pageName}}</span>
+      <h1 class="govuk-heading-l">{{Service}}</h1>
+
+
+
+    <div class="dfe-grid-container">
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h3 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/school/check/consent">Run a check for one parent or guardian</a>
+            </h2>
+            <p>Run an eligibility check for one parent or guardian.</p>
+        </div>
+      </div>
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/school/batch/upload">Run a batch check</a>
+          </h2>
+          <p>Run an eligibility check for multiple parents or guardians.</p>
+        </div>
+      </div>
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/school/review/review-list">Review applications</a>
+          </h2>
+          <p>Review applications that are supported with evidence.</p>
+        </div>
+      </div>
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="">Add eligible applications to your MIS</a>
+          </h2>
+          <p>Add eligible children to your own system and mark their applications as finalised in this service.</p>
+        </div>
+      </div>
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header"
+              href="/fsm/v9/school/search/search">Search all records</a>
+          </h2>
+          <p>Search all records and export results.</p>
+        </div>
+      </div>
+
+      <div class="dfe-card">
+        <div class="dfe-card-container">
+          <h2 class="govuk-heading-m">
+            <a class="govuk-link govuk-link--no-visited-state dfe-card-link--header" href="/fsm/v9/school/guidance/guidance">Guidance</a>
+          </h2>
+          <p>Read guidance on using this service, completing checks and reviewing evidence.</p>
+        </div>
+      </div>
+
+    </div>
+
+</div>
+</div>
+
+{% endblock %}

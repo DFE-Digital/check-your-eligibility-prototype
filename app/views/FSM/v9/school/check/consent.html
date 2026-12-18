@@ -1,0 +1,65 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName = "You must get consent" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <h1 class="govuk-heading-l">{{ pageName }}</h1>
+
+    <div class="govuk-warning-text">
+      <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+      <strong class="govuk-warning-text__text">
+        <span class="govuk-visually-hidden">Warning</span>
+        The parent or guardian must consent for you to apply on their behalf
+      </strong>
+    </div>
+
+    <p>They do not have to be with you, but you must have their consent to apply on their behalf.</p>
+
+    <form action="/fsm/v9/school/check/enter-details" method="post" novalidate>
+
+
+      {% from "govuk/components/checkboxes/macro.njk" import govukCheckboxes %}
+
+      {{ govukCheckboxes({
+        name: "consent",
+        fieldset: {
+          legend: {
+            text: "Confirm you have consent",
+            isPageHeading: false,
+            classes: "govuk-fieldset__legend--s"
+          }
+        },
+        hint: {
+          text: "Select if the parent or guardian has given consent"
+        },
+        items: [
+          {
+            value: "yes",
+            text: "They have given consent"
+          }
+        ]
+      }) }}
+
+
+        {{ govukButton({
+        text: "Confirm consent"
+      }) }}
+
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
+

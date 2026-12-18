@@ -1,0 +1,90 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName = "Free school meals application submitted for Idella Nolan" %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+     <div class="govuk-notification-banner govuk-notification-banner--success" role="alert" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+      <div class="govuk-notification-banner__header">
+        <h1 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+          Success
+        </h1>
+      </div>
+      <div class="govuk-notification-banner__content">
+        <h3 class="govuk-notification-banner__heading">
+          {{ pageName }}
+          <!-- fix content is not consistent compared with apply submitted page-->
+        </h3>
+
+        <p>What should this say?</p>
+
+      </div>
+    </div>
+
+    <h2 class="govuk-heading-l">
+      Application record for {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}
+    </h2>
+
+    <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th class="govuk-table__header">Child</th>
+          <th class="govuk-table__header">Status</th>
+          <th class="govuk-table__header">Reference</th>
+        </tr>
+      </thead>
+
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+
+          <td class="govuk-table__cell">
+            {{ data["person"][0]["first_name"] or "Christina" }}
+            {{ data["person"][0]["last_name"] or data["parent-surname"] or "Nolan" }}
+          </td>
+
+
+          <td class="govuk-table__cell">
+            <strong class="govuk-tag govuk-tag--yellow">Upload evidence</strong>
+          </td>
+          <td class="govuk-table__cell">
+            44455453
+          </td>
+
+
+        </tr>
+      </tbody>
+    </table>
+
+
+
+    <!--fix unsure what the correct content is for an LA - should it not link straight to the record-->
+    <h2 class="govuk-heading-m">What to do next</h2>
+
+    <p>WHAT SHOULD THIS SAY FOR A school who can review?</p>
+
+    <p>WHAT SHOULD THIS SAY FOR A school who can't review?</p>
+
+    {{ govukButton({
+        text: "Run another check",
+        classes: "govuk-button--primary",
+        href: "/fsm/v9/school/check/enter-details"
+
+      }) }}
+
+
+  </div>
+</div>
+
+<script>
+  function printPage() {
+      window.print();  // This will open the print dialog
+  }
+</script>
+
+{% endblock %}
+
+
+
+

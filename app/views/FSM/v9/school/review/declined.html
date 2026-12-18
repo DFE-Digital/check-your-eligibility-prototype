@@ -1,0 +1,73 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+
+
+
+{% set pageName="Record for Emily Johnson has been archived" %}
+
+{% block content %}
+
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <div class="govuk-panel govuk-panel--confirmation">
+      <h1 class="govuk-panel__title">
+        Application declined
+      </h1>
+
+      <div class="govuk-panel__body">
+        Declined on {{ "today" | govukDate }}
+      </div>
+    </div>
+    <hr class="govuk-section-break govuk-section-break--m govuk-section-break">
+
+    <h2 class="govuk-heading-m govuk-!-margin-top-7">
+      Application record for {{ data["parent-firstname"] or "Idella" }} {{ data["parent-surname"] or "Nolan" }}
+    </h2>
+
+    <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th class="govuk-table__header">Child</th>
+          <th class="govuk-table__header">Status</th>
+          <th class="govuk-table__header">Reference</th>
+
+        </tr>
+      </thead>
+
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell">
+            {{ data["person"][0]["first_name"] or "Christina" }}
+            {{ data["person"][0]["last_name"] or data["parent-surname"] or "Nolan" }}
+          </td>
+
+          <td class="govuk-table__cell">
+            <strong class="govuk-tag govuk-tag--orange">Reviewed not eligible</strong>
+          </td>
+
+          <td class="govuk-table__cell">
+            44455453
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+
+
+    <h2 class="govuk-heading-m">What happens next</h2>
+
+    <p class="govuk-body">
+     THIS NEEDS UPDATING? The parent will receive a notification that the child is not eligible after your review.</p>
+
+    <br>
+    <p class="govuk-body">
+      <a class="govuk-link" href="review-list"> Review more applications</a>
+    </p>
+
+  </div>
+</div>
+
+
+
+{% endblock %}

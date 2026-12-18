@@ -1,0 +1,43 @@
+{% extends "layouts/FSM/v9/layout-fsm-school.html" %}
+{% set pageName="Decline this application"%}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }}
+{% endblock %}
+
+{% block content %}
+
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-l">{{pageName}}?</h1>
+
+        <p>  If you decline this application, the parent or guardian will have to start a new application.
+          </p>
+
+
+        <div class="govuk-button-group">
+          {{ govukButton({
+            text: "Decline now",
+            href: "/fsm/v9/school/review/declined"
+          }) }}
+
+
+           {{ govukButton({
+            text: "Cancel",
+            classes: "govuk-button--secondary",
+            href: "javascript:window.history.back()"
+          }) }}
+
+
+        </div>
+
+
+  </div>
+</div>
+
+{% endblock %}
+
